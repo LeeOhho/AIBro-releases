@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T16:43:39.193Z",
-  "releaseNotes": "AI Bro 1.2.2：核心架构升级为纯微内核全插件独立（彻底消灭基座插件 ID 硬编码，支持能力驱动路由、manifest 自描述 icon/replaces 自动迁移、插件自主声明式 UI 无条件优先、按插件隔离的 AES-GCM 加密凭据仓 host.secrets.*、持久化存储 host.storage.* 与声明式表单弹窗）；声明式 UI 契约新增 Sparkline 单/双趋势曲线、紧凑柱阵块 type=\"bars\" 与逐块容错解码；侧栏已启用插件置顶并将入口更名为「插件中心」（双列液态玻璃小卡片网格）；菜单栏默认固定状态色并移除单色/胶囊边框、弹层仅保留左下角「打开 AI Bro」、关于页移除下载镜像。",
-  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.2/AI-Bro-1.2.2-arm64.tar.gz",
-  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.2/AI-Bro-1.2.2.dmg",
-  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.2.2",
-  "sha256": "c021df944b7f790d8cebf237e488cb75b371df0e96999664e8918025d441b97d",
-  "byteLength": 6709460,
-  "ed25519Signature": "EQvMWIBsQmtOA1YfKEm7Fc3cCJMLr4ee7rOdyIVmWIt+irn/Kx6IB9VBCEFSirGAs4GWwJOfxEdryUQQ7wx1BQ=="
+  "publishedAt": "2026-12-05T17:31:31.225Z",
+  "releaseNotes": "AI Bro 1.2.3：全局配色与字阶焕新（纯净雪白 / 深邃哑光曜石黑 + 皇家紫交互主色 + 翡翠薄荷绿健康色 + 极简单色侧栏）；侧栏「设置」收敛为左下角齿轮按钮；设置页新增简体中文 / English 实时切换，并在插件协议中新增 handshake locale 与 plugin.localeChanged 实时通知要求所有插件跟随基座语言；同步 GitHub 命名空间全面迁移至 LeeOhho。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.3/AI-Bro-1.2.3-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.3/AI-Bro-1.2.3.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.3",
+  "sha256": "c688543d4b3618df6b110abeebbf22c4e58a3ebe4f142fe5b3645a6bae502257",
+  "byteLength": 6733044,
+  "ed25519Signature": "Q0hm2KY4+9fW6rZi4+7p99DnQgS+S7LJ5jM4aOw8WUciBMZrm9klvesvZiyeK8nOmKMKDQ6C1xYGM6BPbZo6Dw=="
 }

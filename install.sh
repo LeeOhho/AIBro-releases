@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-REPO="ysq3058301557-a11y/AIBro-releases"
+REPO="LeeOhho/AIBro-releases"
 FEED_URL="https://raw.githubusercontent.com/${REPO}/main/update.json"
 APP_DEST="/Applications/AI Bro.app"
 
