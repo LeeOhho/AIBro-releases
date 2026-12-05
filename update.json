@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "minMacOSVersion": "14.0",
+  "publishedAt": "2026-12-05T11:48:19.373Z",
+  "releaseNotes": "AI Bro 1.0.0 正式发布：现代苹果原生风 × 极客表盘全新设计、自适应浅色/深色模式、按需下载官方插件商店与原生 Ed25519 自动更新。",
+  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.0/AI-Bro-1.0.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.0/AI-Bro-1.0.0.dmg",
+  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.0.0",
+  "sha256": "c53ff74bfaec75601e97a1dc04f627c7098f2aebef99a152fcae7e4a529f5c20",
+  "byteLength": 6304282,
+  "ed25519Signature": "99kjbJP7rNyiJIc1vya1eVlKg7LFNKR/kDGb0aE56Byebqf/SZ7cT/yqpi8j5KdWG8lJzWhxRemZ+vxidvQfAw=="
+}
