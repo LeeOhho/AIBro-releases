@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T12:40:49.098Z",
-  "releaseNotes": "AI Bro 1.0.2：彻底修复应用内「重启并更新」偶发旧进程未退导致双实例问题，新增启动单实例自愈与更新脚本进程兜底清理。",
-  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.2/AI-Bro-1.0.2-arm64.tar.gz",
-  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.2/AI-Bro-1.0.2.dmg",
-  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.0.2",
-  "sha256": "c2bb3423d718eecc66857b6f0048b2a6126e8a47cbce0f54d4a03f8bebd37721",
-  "byteLength": 6342246,
-  "ed25519Signature": "SkKJSYuGr5JyvSFKqLaRnM5FiCdUxZQA8ycGa1r43fqy5FuS/Vg3PJo/JB8GH15bd0lJst5pyBXyo3AQmsPzAQ=="
+  "publishedAt": "2026-12-05T13:01:20.517Z",
+  "releaseNotes": "AI Bro 1.0.3：全面重构极速原生自动更新引擎（原生分块满速下载 + 断点续传/自动重试/API 回退 + 实时网速与阶段提示 + 后台静默预下载 + APFS 瞬时原子替换 + 可选 GitHub 下载镜像）。",
+  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.3/AI-Bro-1.0.3-arm64.tar.gz",
+  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.3/AI-Bro-1.0.3.dmg",
+  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.0.3",
+  "sha256": "80d9b0320aee576fb6887bccdeee8f17474e9cfac6756ebe837ae9db0e363f68",
+  "byteLength": 6395075,
+  "ed25519Signature": "dxzDW1/KWKLwubXgMvVEUrONOY5HriysHBofZ2STGhpLG5pnPl+l/uY9dnReaGEB7kIBsfY9XYPwSmLYiHUHDw=="
 }
