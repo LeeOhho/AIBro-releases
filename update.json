@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T13:39:18.020Z",
-  "releaseNotes": "AI Bro 1.1.0：升级插件基座 2.0（声明式原生侧栏页/菜单栏弹层/自动配置表单、双向主动事件推送、常驻陪伴崩溃熔断、本地目录热开发与版本兼容门控），正式支持首个陪伴插件「Mac 状态监控」。",
-  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.1.0/AI-Bro-1.1.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.1.0/AI-Bro-1.1.0.dmg",
-  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.1.0",
-  "sha256": "7e927b31076e4aca6f97d55a11f7c8a1b6db02a391e8be146ef252ab9077e3e3",
-  "byteLength": 6618035,
-  "ed25519Signature": "ebXKXhqBsZ4DIKKq9+dv4N/JwC81pA/v8VhZZREfcqBYqfkGrsG9E2kRIxV0NqNw5ShAKPIReWtN4whuu/pWDg=="
+  "publishedAt": "2026-12-05T15:33:36.069Z",
+  "releaseNotes": "AI Bro 1.2.0：macOS 26+ 原生 Liquid Glass 液态玻璃全面视觉重构！升级通透液态玻璃菜单栏 Bento 看板（顶部玻璃胶囊一键切换全部已启用插件，新增 22 周发光蓝 Token 活动热力图）、透明无分割线液态玻璃主窗口、macOS 系统设置风格彩色渐变侧栏图标、14pt 镜面高光玻璃卡片、全新「光环基座」App Icon 与自适应紧凑弹层。",
+  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.0/AI-Bro-1.2.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.0/AI-Bro-1.2.0.dmg",
+  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.2.0",
+  "sha256": "655e957c99d7702b3c5103cba34751ff2397c2e561e82c99f78561061413ca64",
+  "byteLength": 6611413,
+  "ed25519Signature": "OV9G419obZ/u3sSScxu2mS7CMWjhIcQ4M1qLNhXM3rS9Z3kO8X1jC7bUtL32PD1CyA0qDIdkn27oq2SQON+hBA=="
 }
