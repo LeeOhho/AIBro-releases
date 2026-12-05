@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T12:31:33.072Z",
-  "releaseNotes": "AI Bro 1.0.1：取消总览回归纯净插件基座、收敛全应用文案、新增插件后台主动监控与自动更新、支持设置选择菜单栏插件及自定义菜单栏展示设计。",
-  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.1/AI-Bro-1.0.1-arm64.tar.gz",
-  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.1/AI-Bro-1.0.1.dmg",
-  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.0.1",
-  "sha256": "395ca0de26c98f0cba978cd2fb4a07dc114dae39bfe9c33f034ce699f7eb89ab",
-  "byteLength": 6337977,
-  "ed25519Signature": "b6ri4Zwaj2fzsLXe3UGvoNeDhWzDcFH7z7gfA2QahAV0uftlH9ADPWwyRlCT6Zx/JqXbA80OoyAvwPoDqjyoAw=="
+  "publishedAt": "2026-12-05T12:40:49.098Z",
+  "releaseNotes": "AI Bro 1.0.2：彻底修复应用内「重启并更新」偶发旧进程未退导致双实例问题，新增启动单实例自愈与更新脚本进程兜底清理。",
+  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.2/AI-Bro-1.0.2-arm64.tar.gz",
+  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.2/AI-Bro-1.0.2.dmg",
+  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.0.2",
+  "sha256": "c2bb3423d718eecc66857b6f0048b2a6126e8a47cbce0f54d4a03f8bebd37721",
+  "byteLength": 6342246,
+  "ed25519Signature": "SkKJSYuGr5JyvSFKqLaRnM5FiCdUxZQA8ycGa1r43fqy5FuS/Vg3PJo/JB8GH15bd0lJst5pyBXyo3AQmsPzAQ=="
 }
