@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T15:33:36.069Z",
-  "releaseNotes": "AI Bro 1.2.0：macOS 26+ 原生 Liquid Glass 液态玻璃全面视觉重构！升级通透液态玻璃菜单栏 Bento 看板（顶部玻璃胶囊一键切换全部已启用插件，新增 22 周发光蓝 Token 活动热力图）、透明无分割线液态玻璃主窗口、macOS 系统设置风格彩色渐变侧栏图标、14pt 镜面高光玻璃卡片、全新「光环基座」App Icon 与自适应紧凑弹层。",
-  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.0/AI-Bro-1.2.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.0/AI-Bro-1.2.0.dmg",
-  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.2.0",
-  "sha256": "655e957c99d7702b3c5103cba34751ff2397c2e561e82c99f78561061413ca64",
-  "byteLength": 6611413,
-  "ed25519Signature": "OV9G419obZ/u3sSScxu2mS7CMWjhIcQ4M1qLNhXM3rS9Z3kO8X1jC7bUtL32PD1CyA0qDIdkn27oq2SQON+hBA=="
+  "publishedAt": "2026-12-05T15:49:47.316Z",
+  "releaseNotes": "AI Bro 1.2.1：彻底修复多插件并发运行时导致 Swift 协作线程池耗尽及重启更新卡死的根因（插件管道升级为非阻塞 kqueue DispatchSource 零线程等待、并发拉起单飞去重消除重复插件进程、重启更新退出清理增加硬超时保护）；完整包含 v1.2.0 原生 macOS 26+ Liquid Glass 液态玻璃界面重构。",
+  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.1/AI-Bro-1.2.1-arm64.tar.gz",
+  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.1/AI-Bro-1.2.1.dmg",
+  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.2.1",
+  "sha256": "7baf80c123e1720ab2599707bde25114de0c1d9c1fb371d6cec3c26d6454ce94",
+  "byteLength": 6622777,
+  "ed25519Signature": "Go1zGlUf2uCK2EPh2BX4nL5Gkrg2RYG69x7OdgMRczOFIzTWwVr8IlE2oPNwKgZXKVqso1FY8Q0ZzYZOpERqAA=="
 }
