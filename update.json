@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.3",
+  "version": "1.1.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T13:01:20.517Z",
-  "releaseNotes": "AI Bro 1.0.3：全面重构极速原生自动更新引擎（原生分块满速下载 + 断点续传/自动重试/API 回退 + 实时网速与阶段提示 + 后台静默预下载 + APFS 瞬时原子替换 + 可选 GitHub 下载镜像）。",
-  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.3/AI-Bro-1.0.3-arm64.tar.gz",
-  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.0.3/AI-Bro-1.0.3.dmg",
-  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.0.3",
-  "sha256": "80d9b0320aee576fb6887bccdeee8f17474e9cfac6756ebe837ae9db0e363f68",
-  "byteLength": 6395075,
-  "ed25519Signature": "dxzDW1/KWKLwubXgMvVEUrONOY5HriysHBofZ2STGhpLG5pnPl+l/uY9dnReaGEB7kIBsfY9XYPwSmLYiHUHDw=="
+  "publishedAt": "2026-12-05T13:39:18.020Z",
+  "releaseNotes": "AI Bro 1.1.0：升级插件基座 2.0（声明式原生侧栏页/菜单栏弹层/自动配置表单、双向主动事件推送、常驻陪伴崩溃熔断、本地目录热开发与版本兼容门控），正式支持首个陪伴插件「Mac 状态监控」。",
+  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.1.0/AI-Bro-1.1.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.1.0/AI-Bro-1.1.0.dmg",
+  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.1.0",
+  "sha256": "7e927b31076e4aca6f97d55a11f7c8a1b6db02a391e8be146ef252ab9077e3e3",
+  "byteLength": 6618035,
+  "ed25519Signature": "ebXKXhqBsZ4DIKKq9+dv4N/JwC81pA/v8VhZZREfcqBYqfkGrsG9E2kRIxV0NqNw5ShAKPIReWtN4whuu/pWDg=="
 }
