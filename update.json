@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T15:49:47.316Z",
-  "releaseNotes": "AI Bro 1.2.1：彻底修复多插件并发运行时导致 Swift 协作线程池耗尽及重启更新卡死的根因（插件管道升级为非阻塞 kqueue DispatchSource 零线程等待、并发拉起单飞去重消除重复插件进程、重启更新退出清理增加硬超时保护）；完整包含 v1.2.0 原生 macOS 26+ Liquid Glass 液态玻璃界面重构。",
-  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.1/AI-Bro-1.2.1-arm64.tar.gz",
-  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.1/AI-Bro-1.2.1.dmg",
-  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.2.1",
-  "sha256": "7baf80c123e1720ab2599707bde25114de0c1d9c1fb371d6cec3c26d6454ce94",
-  "byteLength": 6622777,
-  "ed25519Signature": "Go1zGlUf2uCK2EPh2BX4nL5Gkrg2RYG69x7OdgMRczOFIzTWwVr8IlE2oPNwKgZXKVqso1FY8Q0ZzYZOpERqAA=="
+  "publishedAt": "2026-12-05T16:43:39.193Z",
+  "releaseNotes": "AI Bro 1.2.2：核心架构升级为纯微内核全插件独立（彻底消灭基座插件 ID 硬编码，支持能力驱动路由、manifest 自描述 icon/replaces 自动迁移、插件自主声明式 UI 无条件优先、按插件隔离的 AES-GCM 加密凭据仓 host.secrets.*、持久化存储 host.storage.* 与声明式表单弹窗）；声明式 UI 契约新增 Sparkline 单/双趋势曲线、紧凑柱阵块 type=\"bars\" 与逐块容错解码；侧栏已启用插件置顶并将入口更名为「插件中心」（双列液态玻璃小卡片网格）；菜单栏默认固定状态色并移除单色/胶囊边框、弹层仅保留左下角「打开 AI Bro」、关于页移除下载镜像。",
+  "archiveURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.2/AI-Bro-1.2.2-arm64.tar.gz",
+  "dmgURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/download/v1.2.2/AI-Bro-1.2.2.dmg",
+  "releasePageURL": "https://github.com/ysq3058301557-a11y/AIBro-releases/releases/tag/v1.2.2",
+  "sha256": "c021df944b7f790d8cebf237e488cb75b371df0e96999664e8918025d441b97d",
+  "byteLength": 6709460,
+  "ed25519Signature": "EQvMWIBsQmtOA1YfKEm7Fc3cCJMLr4ee7rOdyIVmWIt+irn/Kx6IB9VBCEFSirGAs4GWwJOfxEdryUQQ7wx1BQ=="
 }
