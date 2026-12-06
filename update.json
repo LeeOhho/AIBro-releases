@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.7",
+  "version": "1.2.8",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-06T05:28:08.196Z",
-  "releaseNotes": "AI Bro 1.2.7：全新精密工业仪器（Braun / Leica）非原生视觉语言（阳极氧化石灰铝/碳黑机身、国际信号橙主色、4–6pt 铣削倒角、16 段 LED 刻度条、12 刻度表盘与机械滑块开关），新增全站精密阻尼过渡动效（菜单栏通道键与周期切换共享滑块、弹层高度平滑伸缩、数值滚动过渡、主窗口侧栏 LED 共轨滑行与微上浮淡入），落地插件统一视觉合同（Contracts/plugin-visual-spec.md），并新增基座安静空闲自动重启更新（静默 45 秒后自动 APFS 原子替换并重启回菜单栏）。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.7/AI-Bro-1.2.7-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.7/AI-Bro-1.2.7.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.7",
-  "sha256": "498f909cf0f2a4cca70f4300f52d5ccc29465471d12de3fdfa1ab8c2b1d203c3",
-  "byteLength": 6855636,
-  "ed25519Signature": "XnONfRs82aTzJMwvPbsSQp6RosgLRvPpnmHyCU7FY3n5OY7tv/FfT2lDZXnqa3GuWICpk0e7urstxCcq88yXBw=="
+  "publishedAt": "2026-12-06T05:54:54.068Z",
+  "releaseNotes": "AI Bro 1.2.8：根治菜单栏弹窗与主窗口切页「跳动式刷新」问题——改用原生 NSWindow animator 锚定顶边 240ms 阻尼平滑伸缩弹层高度（消除 78ms 主线程阻塞与单帧硬跳）、彻底隔离标签滑块与正文布局事务杜绝跨插件卡片形变跳动、弹层打开时并行预热全部插件视图消除占位卡缩跳、消除快速操作与后台刷新导致的按钮 45% 变暗闪烁，并优化页内从透明自然浮现的入场手感。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.8/AI-Bro-1.2.8-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.8/AI-Bro-1.2.8.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.8",
+  "sha256": "59360f95076d8e80a0cff7d97e9e7af4c57f5eead7871d98004acc9f60a27c77",
+  "byteLength": 6867422,
+  "ed25519Signature": "Mj/z1SzorMRZTcqUUmdZ/So8VQkS8Tum6QmBXEHm+WsCWZfloqdlUEJNZDm3ip0Z84zU5XTLDKO2FYPHpxFoBA=="
 }
