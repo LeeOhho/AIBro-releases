@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.8",
+  "version": "1.2.9",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-06T05:54:54.068Z",
-  "releaseNotes": "AI Bro 1.2.8：根治菜单栏弹窗与主窗口切页「跳动式刷新」问题——改用原生 NSWindow animator 锚定顶边 240ms 阻尼平滑伸缩弹层高度（消除 78ms 主线程阻塞与单帧硬跳）、彻底隔离标签滑块与正文布局事务杜绝跨插件卡片形变跳动、弹层打开时并行预热全部插件视图消除占位卡缩跳、消除快速操作与后台刷新导致的按钮 45% 变暗闪烁，并优化页内从透明自然浮现的入场手感。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.8/AI-Bro-1.2.8-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.8/AI-Bro-1.2.8.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.8",
-  "sha256": "59360f95076d8e80a0cff7d97e9e7af4c57f5eead7871d98004acc9f60a27c77",
-  "byteLength": 6867422,
-  "ed25519Signature": "Mj/z1SzorMRZTcqUUmdZ/So8VQkS8Tum6QmBXEHm+WsCWZfloqdlUEJNZDm3ip0Z84zU5XTLDKO2FYPHpxFoBA=="
+  "publishedAt": "2026-12-06T07:04:35.229Z",
+  "releaseNotes": "AI Bro 1.2.9：彻底根治菜单栏弹窗与主窗口切页闪跳——用自定义无边框非抢焦浮动硬件面板（MenuBarTrayPanel: NSPanel）取代系统 NSPopover（彻底消除 _NSPopoverWindow 拉伸空白区与冷启动首帧缩跳，每帧内容与窗口 1:1 锁步伸缩、0.3ms 主线程开销），全新 120Hz 光学遮罩单持久滑块引擎覆盖菜单栏通道条、声明式周期切换（24小时/7天/30天）、分段控件与主窗口侧栏一体滑架（滑块与信号橙 LED 同步平移、跨字反色零白底/黑底吞字），移除误伤子动效的父级 transaction 覆盖，并将切页入场初始透明度抬升至 0.68、Bento 卡片改为同步行网格与主窗口页面预热。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.9/AI-Bro-1.2.9-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.9/AI-Bro-1.2.9.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.9",
+  "sha256": "095b16758ca511be54cbbb316db6ffb1741bd0c07510b843bd788e3a7c0db31c",
+  "byteLength": 6908467,
+  "ed25519Signature": "L+b1/ws/klUiyjkMD4kdg66DSZa/zlVmDnEtSwVUv8lnks3nh06WG696lYCzVo7GZ6ycLqgJ2b/RzbIjnZMoDw=="
 }
