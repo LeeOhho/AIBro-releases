@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-05T18:15:47.090Z",
-  "releaseNotes": "AI Bro 1.2.4：声明式渲染器支持独立 Bento 指标卡网格（metrics style=bento/title）、头部图标与状态胶囊、多核微柱图（miniBars）及单行紧凑列表（list layout=compact、symbol、secondaryValue 与 badge 去重）；更新基座与插件协议并简化说明文字；彻底消除主窗口与弹层透明边缘；修复主页面未关闭时点击菜单栏按钮导致弹层与主窗口同时出现的问题。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.4/AI-Bro-1.2.4-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.4/AI-Bro-1.2.4.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.4",
-  "sha256": "706ba3a3dab48ba0d2b14222efd2ba67c1465612ad448c6c97f4b9a8657229a1",
-  "byteLength": 6749486,
-  "ed25519Signature": "9pmga91FeEYQ60o7WZKDucC8yv7DObI7HAQRZdW474lEv0b9U7e7ZTOfFr+dybpsqDLzOUTdaidKO98zpmTjBg=="
+  "publishedAt": "2026-12-06T01:24:57.228Z",
+  "releaseNotes": "AI Bro 1.2.5：微内核新增 Bento 卡片内多小圆环进度渲染（ui.rings，适配 5H/日/周/月多周期额度）、双门控只读旧版 API 服务与 Key 一次性继承 RPC（host.legacyProviders.export，不删除原库数据），以及声明式页面顶栏 headerActions 按钮防折行优化。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.5/AI-Bro-1.2.5-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.5/AI-Bro-1.2.5.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.5",
+  "sha256": "6df58fd59ed0f3355b7543c16dbd2fa16c3ac1f0b026451ad9bf6cec9670dc63",
+  "byteLength": 6774889,
+  "ed25519Signature": "CrMQS4JL5xCG423jo8IB2s9XlWiKkKGhPesk6jdFnc0dRIHezM7YYjxRQruLkBeQ/6Bd0ADs8TsogtYpJhj7Cg=="
 }
