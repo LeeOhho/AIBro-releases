@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.5",
+  "version": "1.2.6",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-06T01:24:57.228Z",
-  "releaseNotes": "AI Bro 1.2.5：微内核新增 Bento 卡片内多小圆环进度渲染（ui.rings，适配 5H/日/周/月多周期额度）、双门控只读旧版 API 服务与 Key 一次性继承 RPC（host.legacyProviders.export，不删除原库数据），以及声明式页面顶栏 headerActions 按钮防折行优化。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.5/AI-Bro-1.2.5-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.5/AI-Bro-1.2.5.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.5",
-  "sha256": "6df58fd59ed0f3355b7543c16dbd2fa16c3ac1f0b026451ad9bf6cec9670dc63",
-  "byteLength": 6774889,
-  "ed25519Signature": "CrMQS4JL5xCG423jo8IB2s9XlWiKkKGhPesk6jdFnc0dRIHezM7YYjxRQruLkBeQ/6Bd0ADs8TsogtYpJhj7Cg=="
+  "publishedAt": "2026-12-06T03:12:46.599Z",
+  "releaseNotes": "AI Bro 1.2.6：优化基座自动重启更新（LaunchServices 刷新、open -n 新实例存活核验、跨次断点续传、休眠唤醒与失败退避重试、菜单栏/侧栏一键重启更新）、优化插件自动更新（CDN 防缓存与 GitHub API 回退、有界并发升级、升级后自动重置熔断并即时刷新声明式页面与菜单栏、宿主升级后立刻同步兼容插件），并优化 Bento 指标卡片对称垂直居中与纯数值主读数水平居中视觉比例。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.6/AI-Bro-1.2.6-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.6/AI-Bro-1.2.6.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.6",
+  "sha256": "19a62ab7493f00eee81b288c2ee866b9746c9cece6ad84f25d8c2dc8c125074d",
+  "byteLength": 6820156,
+  "ed25519Signature": "4C2xEXnwE1AadVHMOkeam+DWToet/ZVPZTv94ZzeOmWfotuFtGp0xmBj3j0zmRZu7egtSbCLx8lJBlO+d2bVCA=="
 }
