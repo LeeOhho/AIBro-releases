@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.0",
+  "version": "1.3.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-06T14:54:09.024Z",
-  "releaseNotes": "AI Bro 1.3.0：精密工业仪器设计语言全面精修（Vercel Geist × Braun Hairline Matrix）——去除全站伪 3D 顶边高光、柔光阴影与示波折线霓虹发光，整组 Bento 指标升级为统一阳极氧化十字细线矩阵（AIBroHairlineMatrix）并收紧中性态为石墨灰使信号橙成为唯一视觉焦点；新增光学数值/单位基线拆分（AIBroReadoutText）、整数精简字阶、中英文智能字距/行距及精密仪器待机靶心空态；「设置」并入侧栏统一滑轨共用信号橙 LED，设置页底部「关于 + 软件更新」合并为单行（点击版本号静默复制构建信息）；补齐主窗口 ⌘1–⌘5 / ⌘, / ⌘0 / ⌘R 与 380pt 弹层 ←/→ / 1–4 / ⌘R / ⌘O / ⌘, / Esc 全键盘操控，档位切换接入克制触觉反馈（AIBroHaptics）与活跃运行呼吸灯（AIBroBreathingLED）；同步发布 4 个官方插件（AI 订阅 v1.4.2 / 本机监控 v1.7.1 / AI 用量 v1.1.6 / AI 任务 v1.0.6）。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.0/AI-Bro-1.3.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.0/AI-Bro-1.3.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.0",
-  "sha256": "c4bb19e3f8c1f5e90048748ffdd9c50916f02311d621d2b52e1489aff287ce28",
-  "byteLength": 6926058,
-  "ed25519Signature": "nPZy4E7u+0hJcQzXzz6ZfEdcVdNQbPpR2uba94V6XqXrVd7BEJASsArLQJBdhJSEAqRGNVa1SBlr7EQ2Wm/0BA=="
+  "publishedAt": "2026-12-06T15:51:50.307Z",
+  "releaseNotes": "AI Bro 1.3.1：基座极简操作减法 + 声明式列表父子物理缩进层级（indentLevel）——声明式 list 新增向后兼容的 PluginUIRowItem.indentLevel（0...2），同组子行按 24pt 物理缩进、附 6pt 前导圆点且无硬分割线，副标题与 2pt 进度细轨与子行标题对齐，跨组清晰实线分隔；插件中心卡片支持点击直达、管理菜单从 7 项+三级子菜单瘦身为「偏好设置 / 卸载」，顶栏收口本地导入至低调「⋯」且发现卡片隐藏默认 ⓘ；运行日志、重启进程、权限校验与热开发目录统一收敛至按住 ⌥ Option 渐进展开（故障时就地显示重试/日志）；插件页顶栏改为单键直达偏好且零配置插件自动隐藏；设置页合并应用与插件为单一「自动更新」开关、去掉重复「仅图标」与图标风格行，收敛为 3 档样式 × 2 档密度；在插件合同中固化零配置优先（optionsSchema ≤ 2 项）规范。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.1/AI-Bro-1.3.1-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.1/AI-Bro-1.3.1.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.1",
+  "sha256": "46f9fc12a76c1e38255e3611d3584ce9a3725a7120ba849fbd00482878204793",
+  "byteLength": 6941367,
+  "ed25519Signature": "6CrOlUJeWxk5pHjVW53ISC43h+OQJ8N9VpWAIrTHHzG0UfeyH3vVsOR8TwfNs5d3aGupU9lLkPRk8YIxTDMCCQ=="
 }
