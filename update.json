@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.9",
+  "version": "1.2.10",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-06T07:04:35.229Z",
-  "releaseNotes": "AI Bro 1.2.9：彻底根治菜单栏弹窗与主窗口切页闪跳——用自定义无边框非抢焦浮动硬件面板（MenuBarTrayPanel: NSPanel）取代系统 NSPopover（彻底消除 _NSPopoverWindow 拉伸空白区与冷启动首帧缩跳，每帧内容与窗口 1:1 锁步伸缩、0.3ms 主线程开销），全新 120Hz 光学遮罩单持久滑块引擎覆盖菜单栏通道条、声明式周期切换（24小时/7天/30天）、分段控件与主窗口侧栏一体滑架（滑块与信号橙 LED 同步平移、跨字反色零白底/黑底吞字），移除误伤子动效的父级 transaction 覆盖，并将切页入场初始透明度抬升至 0.68、Bento 卡片改为同步行网格与主窗口页面预热。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.9/AI-Bro-1.2.9-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.9/AI-Bro-1.2.9.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.9",
-  "sha256": "095b16758ca511be54cbbb316db6ffb1741bd0c07510b843bd788e3a7c0db31c",
-  "byteLength": 6908467,
-  "ed25519Signature": "L+b1/ws/klUiyjkMD4kdg66DSZa/zlVmDnEtSwVUv8lnks3nh06WG696lYCzVo7GZ6ycLqgJ2b/RzbIjnZMoDw=="
+  "publishedAt": "2026-12-06T08:43:58.907Z",
+  "releaseNotes": "AI Bro 1.2.10：全界面组件精简与丝印级中英文案打磨——声明式插件页顶栏动作收口至最多 2 项并尊重信号橙主按钮语义，设置/日志/热重载归入顶栏「⋯」菜单，右上角刷新键下发 forceRefresh 触发真实刷新；插件中心在总数 ≤6 时自动隐藏冗余搜索栏、移除重复「打开」按钮并统一单色阳极图标；设置页清除紫蓝彩色图标并合并「系统与更新」区段，菜单栏预览条收紧至 30pt 实体阳极条；全面补齐声明式表单/设置/日志/弹窗与空态英文双语，同步发布 4 个官方插件（AI 订阅 v1.4.1 / 本机监控 v1.6.1 / AI 用量 v1.1.5 / AI 任务 v1.0.5）统一命名间距、去重徽章与修复语义细节。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.10/AI-Bro-1.2.10-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.2.10/AI-Bro-1.2.10.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.2.10",
+  "sha256": "62a70c65291d469fdf679f4cc3d0625cd9338c336d9a4043142b235b324b4e6a",
+  "byteLength": 6911440,
+  "ed25519Signature": "7eCKY3RpwFOfB5Gzveo2fZ4yPvegYGuaqcCgPoxfIE8mOTWL0Rp4CvuzJGmD+mPaaB4kTyC5jSWE+Y7eKF4xCQ=="
 }
