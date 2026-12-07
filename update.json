@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.7",
+  "version": "1.3.8",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-07T15:10:14.150Z",
-  "releaseNotes": "AI Bro 1.3.7：新增「设置 → 菜单栏」1:1 实时配置工作台，支持多插件顶部状态栏并排串联、拖拽/按键统一调序、独立控制顶栏常驻与 380pt 弹层显示（与主窗口侧栏完全解耦）及点击顶栏直达对应弹窗页；全基座升级为 PingFang SC 灰度抗锯齿轻量字阶与 .light 极细单色图标；新增声明式原生文件选择器（ui.filePicker）与表单文件选择字段，为「自定义触发」等插件提供零超时原生访达选文件体验。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.7/AI-Bro-1.3.7-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.7/AI-Bro-1.3.7.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.7",
-  "sha256": "eb20020f67a5f945aea0fa7c70d1ac8eaf1b5bf063a7593a90ecf3a6879d0580",
-  "byteLength": 7146829,
-  "ed25519Signature": "yBm0S9HK+tFn8BQ6EK6HtZ8VX6YI63/paonPEBkaqabilv80i7HOG35cOdbcKBfmenz69fzDmqUpArrUTGVPCQ=="
+  "publishedAt": "2026-12-07T16:41:04.799Z",
+  "releaseNotes": "AI Bro 1.3.8：重构设置页信息架构——顶部外观与语言收口为 48pt 极简单行（含 5 枚快捷色点），悬停或点击后向下悬浮展开 16 套高辨识度实体微型窗口色卡（零推挤下方页面，光标移开自动折叠）；菜单栏实时工作台在超过 6 个插件时左侧启用独立有界内滚、右侧 1:1 模拟器始终锁定同屏无需上下反复翻看；底部开机启动与自动更新升级为双列并排卡，整页几乎一屏尽览；同步将右侧内容区、弹层顶栏页签与声明式卡片全面统一为与左侧栏一致的轻盈 PingFang SC 字阶与 .light 极细图标，并升级表单文件选择器的原生访达直选体验。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.8/AI-Bro-1.3.8-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.8/AI-Bro-1.3.8.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.8",
+  "sha256": "c54c04861105b77622713e69dd6bc9df575932fc04b57adf05532a3fee604b0b",
+  "byteLength": 7192119,
+  "ed25519Signature": "XvCemRj5AToLhY6XpaThJFbfkUr4ocYTSrw9Wvzq69Hr3FKhK7Z4ig2BHsscZCwhX+p8/vhinpJhLZcaAXAvCQ=="
 }
