@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.5",
+  "version": "1.3.6",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-07T10:47:27.431Z",
-  "releaseNotes": "AI Bro 1.3.5：修复 Hardened Runtime 缺少定位资源声明（com.apple.security.personal-information.location）导致点击「授权读取 Wi-Fi」时系统定位授权弹窗被 macOS locationd 拦截的问题；补全 NSLocationAlwaysAndWhenInUseUsageDescription 并在授权请求前激活应用窗口，确保「定时断网」插件 v1.1.0 正常弹出系统授权并自动识别当前 Wi-Fi 名称。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.5/AI-Bro-1.3.5-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.5/AI-Bro-1.3.5.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.5",
-  "sha256": "340ab6a076c2ca8df268b729bc52d8ad9af87d4e55448bb1ce7e1a341ce1d9a9",
-  "byteLength": 6988682,
-  "ed25519Signature": "oAL7X+2uOhU2SwifNjh0rXNvHWA/Ma44sKLlDQZz9iQ7X6SjxMkvmyDlpKFIZWdigccfOaTaknrhqClH+4eeAQ=="
+  "publishedAt": "2026-12-07T12:03:02.225Z",
+  "releaseNotes": "AI Bro 1.3.6：新增 12 套精选主题背景色板（共 16 套：8 套浅色纸感 + 8 套深色 OLED 高定，默认保持暖白，设置页升级为 4×4 色卡网格并全套通过 WCAG AA 对比度校验）；全面打通应用内一键「重启并更新」，兼容 ~/Applications、旧包名与自定义可写目录原地更新，并支持从 macOS App Translocation / 只读 DMG 自动安装至「应用程序」并清除隔离标记后重启，不再强制跳转发布页。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.6/AI-Bro-1.3.6-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.6/AI-Bro-1.3.6.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.6",
+  "sha256": "326917ec47a85f48c9e9e9c5991918b3e0dd950aa4e73f7fd975734aed1ead4a",
+  "byteLength": 7010995,
+  "ed25519Signature": "FYFQcpgumlqySLFgZ4CNnkes9Wx07qcvmiayD2UW533VVIdkELgo3gsl2hwC/7m4ChnjQylqpEEWg/vX02NCCw=="
 }
