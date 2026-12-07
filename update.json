@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.3",
+  "version": "1.3.4",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-07T04:50:50.093Z",
-  "releaseNotes": "AI Bro 1.3.3：菜单栏弹窗多插件「选中展开全名 + 图标键帽轨」切换优化——当已启用插件达到 5 个及以上（或英文标题较宽）时，380pt 弹层顶栏自动切换为当前插件信号橙展开全名、其余插件收紧为紧凑单色图标键帽（鼠标悬停显示完整名称与数字编号），无需横向滚动即可一屏展示 5–9 个插件并单击直达；10 个及以上插件自动在末位收口「+N ▾」溢出清单（附实时状态摘要）且选中项自动置顶显露；弹层快捷键扩展至 1–9 与 Tab / Shift+Tab（主窗插件快捷键扩展至 ⌘1–⌘8）。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.3/AI-Bro-1.3.3-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.3/AI-Bro-1.3.3.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.3",
-  "sha256": "d805f1d56783df030dfd99755540410efa0c3603c9d8a57437d89dd4c28a147d",
-  "byteLength": 6973003,
-  "ed25519Signature": "X8t1bLsI6Jsmp3ttajyiTVdbPqnCAZO2t4c1Xwzfs6RSl7u59n3r+G4cDfBeK+edS7TdUzl0xX58+4hMfgE5BQ=="
+  "publishedAt": "2026-12-07T09:49:34.433Z",
+  "releaseNotes": "AI Bro 1.3.4：新增受控只读 Wi-Fi 名称（SSID）读取原语（host.wifi）与官方「定时断网」插件 v1.1.0 协同——宿主基座通过 Apple 合规 CoreLocation + CoreWLAN 路径按需只读返回当前 Wi-Fi 名称与本机已保存 Wi-Fi 列表（冷启动零定位弹窗，仅在用户于插件内主动授权后生效，绝不记录或上传位置）；配合「定时断网」插件支持按自定义工作日、自定义时间与限定 Wi-Fi 名单自动关闭/开启本机 Wi-Fi，支持当前 Wi-Fi 一键加入名单、跨夜自动恢复与手动接管防回弹保护。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.4/AI-Bro-1.3.4-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.4/AI-Bro-1.3.4.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.4",
+  "sha256": "9a4c88b27f7102e8f01e90056f2be0f8b4f65bee6fd3f2b202757c5432bbbac9",
+  "byteLength": 6988714,
+  "ed25519Signature": "CrA5MOBCHyNLkiZs9JT4bT9auyXKk6KARG1BuOYXn9rYo38zpvo0oRLZqmmNYAx//DL5KiMZ2+y2BmTKOgyEDg=="
 }
