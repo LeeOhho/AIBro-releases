@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.2",
+  "version": "1.3.3",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-07T01:56:53.720Z",
-  "releaseNotes": "AI Bro 1.3.2：闭合框留缝隙重设计 + 8pt 模块倒角 + 四套背景主题可选（默认暖白）——设置页外观新增「暖白（默认）/ 暖炭 / 纯白 / 纯黑」四套纯平哑光主题实时无闪烁切换（向下兼容历史跟随系统偏好），四套色板全量满足 WCAG AA 对比度；全站指标网格与 Bento 卡片重构为 8pt 倒角独立闭合模块，保留微阶差卡面与 10pt（主窗）/ 8pt（380pt 弹层）呼吸缝隙；逐组件独立打磨边界细节：状态徽章采用 2pt 左语义色条防抢框、次级键帽与分段滑块加入 1pt 实体底棱、CPU 柱阵增加 1pt 零刻度基线、树形列表内嵌 1pt 垂直树脊线、380pt 菜单栏弹层采用双环机身框确保纯黑模式下在深色壁纸上依然清晰利落。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.2/AI-Bro-1.3.2-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.2/AI-Bro-1.3.2.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.2",
-  "sha256": "aaf61720b402c740feb7fb7eb805ab0a8824223d483dbed3e2994473b687f5a3",
-  "byteLength": 6951753,
-  "ed25519Signature": "o+VubH3Nl/u5+mW5ngqlHWRBpvnRhmNZVFhPaChVMeHCG1zE9YmnmOGeFrSm1x9tY1FsOzj07esxoLJT07dADw=="
+  "publishedAt": "2026-12-07T04:50:50.093Z",
+  "releaseNotes": "AI Bro 1.3.3：菜单栏弹窗多插件「选中展开全名 + 图标键帽轨」切换优化——当已启用插件达到 5 个及以上（或英文标题较宽）时，380pt 弹层顶栏自动切换为当前插件信号橙展开全名、其余插件收紧为紧凑单色图标键帽（鼠标悬停显示完整名称与数字编号），无需横向滚动即可一屏展示 5–9 个插件并单击直达；10 个及以上插件自动在末位收口「+N ▾」溢出清单（附实时状态摘要）且选中项自动置顶显露；弹层快捷键扩展至 1–9 与 Tab / Shift+Tab（主窗插件快捷键扩展至 ⌘1–⌘8）。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.3/AI-Bro-1.3.3-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.3/AI-Bro-1.3.3.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.3",
+  "sha256": "d805f1d56783df030dfd99755540410efa0c3603c9d8a57437d89dd4c28a147d",
+  "byteLength": 6973003,
+  "ed25519Signature": "X8t1bLsI6Jsmp3ttajyiTVdbPqnCAZO2t4c1Xwzfs6RSl7u59n3r+G4cDfBeK+edS7TdUzl0xX58+4hMfgE5BQ=="
 }
