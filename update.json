@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.0",
+  "version": "2.0.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-08T09:54:38.841Z",
-  "releaseNotes": "AI Bro 1.4.0：基座瘦身为纯插件内核——移除宿主内建的额度与用量页面，侧栏只保留插件中心与设置，所有业务页面由已启用插件自主提供；比例读数不再被写死成一种造型，插件可用新增的 visual 选择连续细轨、分段电平条、单值表盘或纯读数，并用 showsValue 与 unit 精确控制显示与单位；实现与插件仓库彻底拆分，插件协议仍为 v1，旧插件零改动继续工作。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.4.0/AI-Bro-1.4.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.4.0/AI-Bro-1.4.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.4.0",
-  "sha256": "4ae7c1001eab4ed51ccf6b19d285e76ff2743f26040b39b8dbc09b4128bea1c4",
-  "byteLength": 5533539,
-  "ed25519Signature": "ex920sKJEPMdoZCV5/eZa0tLWQIorUm1RpGL56eysW1TZ0memIq4FwRoOPZbwfUvnIg7PbcY9+S1+Y482V+rDg=="
+  "publishedAt": "2026-12-08T11:24:57.194Z",
+  "releaseNotes": "AI Bro 2.0.0：宿主定时原语 host.schedule（幂等时间槽 + 休眠唤醒合并）、协议 v1 冻结（插件零改动无感升级）、进度条形态解绑（连续细轨 / 分段 / 表盘 / 纯读数由插件按需声明）、网络边界规范落地合同。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.0.0/AI-Bro-2.0.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.0.0/AI-Bro-2.0.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.0.0",
+  "sha256": "1e6d162c9ffef2cfcc97c686b057b81f56b60fc36ad52021db6873af368a37da",
+  "byteLength": 5564291,
+  "ed25519Signature": "CqezUB4AJInsoBf1OfnqUL1x8l9QAIyofz+ijQqsHZ5DZ0O6SeyFDYAqF8CocSt4m4cr9pqNCm6bAGrndt7gDQ=="
 }
