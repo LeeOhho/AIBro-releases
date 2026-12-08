@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.8",
+  "version": "1.4.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-07T16:41:04.799Z",
-  "releaseNotes": "AI Bro 1.3.8：重构设置页信息架构——顶部外观与语言收口为 48pt 极简单行（含 5 枚快捷色点），悬停或点击后向下悬浮展开 16 套高辨识度实体微型窗口色卡（零推挤下方页面，光标移开自动折叠）；菜单栏实时工作台在超过 6 个插件时左侧启用独立有界内滚、右侧 1:1 模拟器始终锁定同屏无需上下反复翻看；底部开机启动与自动更新升级为双列并排卡，整页几乎一屏尽览；同步将右侧内容区、弹层顶栏页签与声明式卡片全面统一为与左侧栏一致的轻盈 PingFang SC 字阶与 .light 极细图标，并升级表单文件选择器的原生访达直选体验。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.8/AI-Bro-1.3.8-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.3.8/AI-Bro-1.3.8.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.3.8",
-  "sha256": "c54c04861105b77622713e69dd6bc9df575932fc04b57adf05532a3fee604b0b",
-  "byteLength": 7192119,
-  "ed25519Signature": "XvCemRj5AToLhY6XpaThJFbfkUr4ocYTSrw9Wvzq69Hr3FKhK7Z4ig2BHsscZCwhX+p8/vhinpJhLZcaAXAvCQ=="
+  "publishedAt": "2026-12-08T09:54:38.841Z",
+  "releaseNotes": "AI Bro 1.4.0：基座瘦身为纯插件内核——移除宿主内建的额度与用量页面，侧栏只保留插件中心与设置，所有业务页面由已启用插件自主提供；比例读数不再被写死成一种造型，插件可用新增的 visual 选择连续细轨、分段电平条、单值表盘或纯读数，并用 showsValue 与 unit 精确控制显示与单位；实现与插件仓库彻底拆分，插件协议仍为 v1，旧插件零改动继续工作。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.4.0/AI-Bro-1.4.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v1.4.0/AI-Bro-1.4.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v1.4.0",
+  "sha256": "4ae7c1001eab4ed51ccf6b19d285e76ff2743f26040b39b8dbc09b4128bea1c4",
+  "byteLength": 5533539,
+  "ed25519Signature": "ex920sKJEPMdoZCV5/eZa0tLWQIorUm1RpGL56eysW1TZ0memIq4FwRoOPZbwfUvnIg7PbcY9+S1+Y482V+rDg=="
 }
