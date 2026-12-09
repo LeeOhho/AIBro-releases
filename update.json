@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.2.0",
+  "version": "2.5.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-09T10:47:39.913Z",
-  "releaseNotes": "AI Bro 2.2.0：侧栏升级为 Dock 式精选固定 + 双管理底座（插件管理 / 主题管理 / 设置）与全局 ⌘K 快速跳转；推出零代码声明式主题插件生态（内置 3 套保底主题 + 官方主题市场 15 套含毛玻璃主题 + 可视化主题工坊与老主题无损迁移）；同步完成全方位性能优化——隐藏弹层与窗口静默冻结、单遍类型化 JSON-RPC、内存定时缓存、SQLite WAL 自动截断、渲染缓存与顶栏自适应 on-demand 按需休眠，实测基座内存由 119–248 MB 降至稳定 54 MB（-78%）、整套稳态 CPU 降低 78%。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.2.0/AI-Bro-2.2.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.2.0/AI-Bro-2.2.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.2.0",
-  "sha256": "a84264c358859a7f228b0e21bc0a49502d85baeb753e289ee6def0702b505b9f",
-  "byteLength": 6167210,
-  "ed25519Signature": "WKwjMgf45zI94oP1MwlAP/TflPuEscE9KzLifxfasS1J6JE9P+ravQpXA0jx36GIYvWFfEpT+ZLnhnOWEpwVBg=="
+  "publishedAt": "2026-12-09T17:10:39.282Z",
+  "releaseNotes": "AI Bro 2.5.0 将主窗口、菜单栏弹窗、插件页面、主题工坊和设置迁移到原生 AppKit，减少启动开销和常驻内存，让菜单栏响应更快。\n\n- 只在首次打开时创建窗口和弹窗，隐藏后暂停界面刷新。\n- 长列表复用可见行，插件数据更新时保留滚动位置，单选操作按插件声明的顺序显示。\n- 沿用现有插件协议、账号、配置与数据目录。升级无需重新安装插件。网页微应用继续使用系统 WebKit。\n\n适用于 Apple 芯片 Mac，需 macOS 14 或更高版本。已安装用户可在「设置」中检查更新。此版本使用项目本地签名，未经过 Apple 公证。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.5.0/AI-Bro-2.5.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.5.0/AI-Bro-2.5.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.5.0",
+  "sha256": "ee28c76a260e15c62574fe755b55fa64b93be4e708be670f3d96158e5eb0b0af",
+  "byteLength": 5290637,
+  "ed25519Signature": "cwE68eY0azKfNys5Tfmlsgz6R2Vgs+MEptD4RqN6j+RsxnVdM4xo4uFdKPNo0mWe1iSUFnZOWbEVltYhf2kJBA=="
 }
