@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-08T11:24:57.194Z",
-  "releaseNotes": "AI Bro 2.0.0：宿主定时原语 host.schedule（幂等时间槽 + 休眠唤醒合并）、协议 v1 冻结（插件零改动无感升级）、进度条形态解绑（连续细轨 / 分段 / 表盘 / 纯读数由插件按需声明）、网络边界规范落地合同。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.0.0/AI-Bro-2.0.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.0.0/AI-Bro-2.0.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.0.0",
-  "sha256": "1e6d162c9ffef2cfcc97c686b057b81f56b60fc36ad52021db6873af368a37da",
-  "byteLength": 5564291,
-  "ed25519Signature": "CqezUB4AJInsoBf1OfnqUL1x8l9QAIyofz+ijQqsHZ5DZ0O6SeyFDYAqF8CocSt4m4cr9pqNCm6bAGrndt7gDQ=="
+  "publishedAt": "2026-12-09T06:37:00.527Z",
+  "releaseNotes": "AI Bro 2.1.0：新增受控沙箱网页微应用能力（ui.webView 与零进程 manifest.webApp），并统一精密表盘、键盘焦点与数值滚动细节。\n\n- 受控网页微应用：支持零进程纯清单 manifest.webApp 与混合声明式 webView 块，由系统 WKWebView 隔离渲染（零 Chromium、冷启动零加载、3 实例 LRU 回收、按插件独立持久化会话、强制公网 HTTPS 域名白名单与声明式 CSS 裁剪，严禁 JS 注入及暴露宿主凭据）。\n- 原生级封装体验：默认无地址栏全出血直贴弹层机身，底栏收敛为 34pt 硬件条；支持拖拽顶栏离轨浮窗与置顶常显（⌘⇧P）、拖拽右下角自由缩放并按插件记忆尺寸（最高 860×860pt）、顶栏单图标一键直达、16 套主题 --aibro-* CSS 变量零刷新实时融合、首屏零白屏，以及跨应用切回后的中文输入法与剪贴板快捷键支持。\n- 设计与交互细节：统一单值与多环精密表盘刻度件、补齐键盘焦点环可见性、统一弹层主读数与声明式页数值滚动动效。\n- 协议保持 v1，完全向后兼容全部现有插件。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.1.0/AI-Bro-2.1.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.1.0/AI-Bro-2.1.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.1.0",
+  "sha256": "504f9f62f7a8a4b83c0aca9eca226411ec83ef8181a69f32cccd4eb2fe642906",
+  "byteLength": 5670951,
+  "ed25519Signature": "fJ1dI5JBeaGTUHsonC5oCsoGJciEUSgVTOKfaHIrhtwiBcgrZdKXzO48+/xm6GZ32nmu2z0QyiumGi1mhaVLCA=="
 }
