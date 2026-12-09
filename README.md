@@ -2,7 +2,7 @@
 
 **AI Bro** 是 macOS（Apple Silicon · macOS 14+）原生轻内核菜单栏陪伴基座，采用 Direction A（精密工业仪器）视觉设计语言，通过按需下载的独立官方插件（[`AIBro-plugins`](https://github.com/LeeOhho/AIBro-plugins)）提供 AI 订阅与额度监控、30 来源本机 AI 用量统计、Mac 状态监控、AI 任务、考勤助手、定时断网、投资趋势与自定义触发等能力。
 
-- 当前最新版本：**v1.4.0**
+- 当前最新版本：**v2.5.0**
 - 官方插件与商店索引：[`LeeOhho/AIBro-plugins`](https://github.com/LeeOhho/AIBro-plugins)
 - 基座面向插件能力变更日志：[`contracts/host-changelog.md`](https://github.com/LeeOhho/AIBro-plugins/blob/main/contracts/host-changelog.md)
 
@@ -16,7 +16,7 @@ curl -fsSL https://raw.githubusercontent.com/LeeOhho/AIBro-releases/main/install
 
 ## 方式二：手动下载 DMG 安装
 
-1. 前往 [Releases](https://github.com/LeeOhho/AIBro-releases/releases/latest) 下载 `AI-Bro-1.4.0.dmg`；
+1. 前往 [Releases](https://github.com/LeeOhho/AIBro-releases/releases/latest) 下载 `AI-Bro-2.5.0.dmg`；
 2. 双击打开并将 `AI Bro.app` 拖入 `Applications`（应用程序）文件夹；
 3. 本应用暂未购买 Apple 付费公证，首次从浏览器下载打开前可在终端执行一次：
 
