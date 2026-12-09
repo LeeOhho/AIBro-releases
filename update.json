@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.1.0",
+  "version": "2.2.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-09T06:37:00.527Z",
-  "releaseNotes": "AI Bro 2.1.0：新增受控沙箱网页微应用能力（ui.webView 与零进程 manifest.webApp），并统一精密表盘、键盘焦点与数值滚动细节。\n\n- 受控网页微应用：支持零进程纯清单 manifest.webApp 与混合声明式 webView 块，由系统 WKWebView 隔离渲染（零 Chromium、冷启动零加载、3 实例 LRU 回收、按插件独立持久化会话、强制公网 HTTPS 域名白名单与声明式 CSS 裁剪，严禁 JS 注入及暴露宿主凭据）。\n- 原生级封装体验：默认无地址栏全出血直贴弹层机身，底栏收敛为 34pt 硬件条；支持拖拽顶栏离轨浮窗与置顶常显（⌘⇧P）、拖拽右下角自由缩放并按插件记忆尺寸（最高 860×860pt）、顶栏单图标一键直达、16 套主题 --aibro-* CSS 变量零刷新实时融合、首屏零白屏，以及跨应用切回后的中文输入法与剪贴板快捷键支持。\n- 设计与交互细节：统一单值与多环精密表盘刻度件、补齐键盘焦点环可见性、统一弹层主读数与声明式页数值滚动动效。\n- 协议保持 v1，完全向后兼容全部现有插件。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.1.0/AI-Bro-2.1.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.1.0/AI-Bro-2.1.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.1.0",
-  "sha256": "504f9f62f7a8a4b83c0aca9eca226411ec83ef8181a69f32cccd4eb2fe642906",
-  "byteLength": 5670951,
-  "ed25519Signature": "fJ1dI5JBeaGTUHsonC5oCsoGJciEUSgVTOKfaHIrhtwiBcgrZdKXzO48+/xm6GZ32nmu2z0QyiumGi1mhaVLCA=="
+  "publishedAt": "2026-12-09T10:47:39.913Z",
+  "releaseNotes": "AI Bro 2.2.0：侧栏升级为 Dock 式精选固定 + 双管理底座（插件管理 / 主题管理 / 设置）与全局 ⌘K 快速跳转；推出零代码声明式主题插件生态（内置 3 套保底主题 + 官方主题市场 15 套含毛玻璃主题 + 可视化主题工坊与老主题无损迁移）；同步完成全方位性能优化——隐藏弹层与窗口静默冻结、单遍类型化 JSON-RPC、内存定时缓存、SQLite WAL 自动截断、渲染缓存与顶栏自适应 on-demand 按需休眠，实测基座内存由 119–248 MB 降至稳定 54 MB（-78%）、整套稳态 CPU 降低 78%。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.2.0/AI-Bro-2.2.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.2.0/AI-Bro-2.2.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.2.0",
+  "sha256": "a84264c358859a7f228b0e21bc0a49502d85baeb753e289ee6def0702b505b9f",
+  "byteLength": 6167210,
+  "ed25519Signature": "WKwjMgf45zI94oP1MwlAP/TflPuEscE9KzLifxfasS1J6JE9P+ravQpXA0jx36GIYvWFfEpT+ZLnhnOWEpwVBg=="
 }
