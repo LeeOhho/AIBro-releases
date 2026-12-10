@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.7.0",
+  "version": "2.7.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-10T05:05:06.166Z",
-  "releaseNotes": "AI Bro 2.7.0：纯 AppKit「克制编辑风 × 精密仪器」（Editorial Instrument v3）与 CALayer 弹簧动效重构。修复西文/中文双语光学混排与像素对齐细线图标，默认暖白/暖炭升级为更清透的 Editorial Chalk/Carbon；机械拨片开关、分段滑轨与弹层通道栏全面改由持久化 CALayer + 临界阻尼弹簧驱动；落实单层表面铁律彻底去除多层“框套框”，380pt 弹层直铺 Bento 卡片且 4 环读数零截断；左侧 184pt 导航栏新增插件默认 Top 5 +「展开全部」独立滚动。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.0/AI-Bro-2.7.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.0/AI-Bro-2.7.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.7.0",
-  "sha256": "86dbbb32c2239eb096f23aec65f621b1605d8da814fd78d8ffdab5cbe28b5ef1",
-  "byteLength": 5377219,
-  "ed25519Signature": "7kpmHKVSICblgwrsdCxMLyxiLn2RyPJvbrK8vBkhhVFaegXVRraqUGNNbn42WsKZ/TPGnAhqOcbAPG7B6PS0DA=="
+  "publishedAt": "2026-12-10T06:12:01.593Z",
+  "releaseNotes": "AI Bro 2.7.1：修复插件高频推送 host.ui.invalidate 时把 Swift.CancellationError 渲染为整页红字报错的紧急缺陷，新增最新请求代际护栏与 180ms 尾沿合并；host.schedule.list 补齐 lastFiredAt 与 missedSlots（plugin.scheduleFired 同步补齐 missedSlots / coalesced），方便插件在离线或休眠唤醒后准确判定错过的时间槽；新增声明式运行/完成态原语 ui.activityState（hero / metrics / list 行支持 state: idle | running | done，由纯 AppKit CALayer 呈现原生柔和旋转与完成确认态并遵循 Reduce Motion）；补全 PluginMenuBarPayload / PluginMenuBarTone（兼容 healthy 与 success 别名）、hero 字段表及 v2.7.x 380pt 弹层一屏直读定量高度预算。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.1/AI-Bro-2.7.1-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.1/AI-Bro-2.7.1.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.7.1",
+  "sha256": "113a6716105a561bff9a82b7d0c6f6bbbe24ce3c58c4df21339a4b5358058eaf",
+  "byteLength": 5400341,
+  "ed25519Signature": "gC+fivSHTri4fq/xg2sL+kCKQnvaWSDpVm3vlNPXU6YTmQ6fGHWkZIdz+oL1pJtmZTYCwCV2+lU7MtiZVJ9GCg=="
 }
