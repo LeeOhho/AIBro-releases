@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.7.1",
+  "version": "2.7.2",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-10T06:12:01.593Z",
-  "releaseNotes": "AI Bro 2.7.1：修复插件高频推送 host.ui.invalidate 时把 Swift.CancellationError 渲染为整页红字报错的紧急缺陷，新增最新请求代际护栏与 180ms 尾沿合并；host.schedule.list 补齐 lastFiredAt 与 missedSlots（plugin.scheduleFired 同步补齐 missedSlots / coalesced），方便插件在离线或休眠唤醒后准确判定错过的时间槽；新增声明式运行/完成态原语 ui.activityState（hero / metrics / list 行支持 state: idle | running | done，由纯 AppKit CALayer 呈现原生柔和旋转与完成确认态并遵循 Reduce Motion）；补全 PluginMenuBarPayload / PluginMenuBarTone（兼容 healthy 与 success 别名）、hero 字段表及 v2.7.x 380pt 弹层一屏直读定量高度预算。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.1/AI-Bro-2.7.1-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.1/AI-Bro-2.7.1.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.7.1",
-  "sha256": "113a6716105a561bff9a82b7d0c6f6bbbe24ce3c58c4df21339a4b5358058eaf",
-  "byteLength": 5400341,
-  "ed25519Signature": "gC+fivSHTri4fq/xg2sL+kCKQnvaWSDpVm3vlNPXU6YTmQ6fGHWkZIdz+oL1pJtmZTYCwCV2+lU7MtiZVJ9GCg=="
+  "publishedAt": "2026-12-10T08:09:49.293Z",
+  "releaseNotes": "AI Bro 2.7.2：全面升级零进程 webApp 微应用基座能力——新增声明式划词/剪贴板一键查询（webApp.textQueryTemplate，纯 HTTPS 导航零 JS 注入，支持 ⌘⇧V、弹层/侧栏剪贴板按钮、菜单栏右键、⌘K 与 macOS 原生划词服务 NSServices）；支持中英双语入口与模板自动联动（urlEn / textQueryTemplateEn）；补齐深度主题 19 项 CSS 变量、data-aibro-surface/pinned 容器属性与毛玻璃材质透明联动；明确用户手势单向写入剪贴板与默认拒绝麦克风/摄像头策略；新增网络超时/不可达时的 Direction A 原生错误兜底页（支持 ⌘R 重试与浏览器打开），并统一三份协议合同口径。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.2/AI-Bro-2.7.2-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.2/AI-Bro-2.7.2.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.7.2",
+  "sha256": "34b0048d4f4812906ca201e88944939f4552fdaf0bf0e1b6f33994996cb44f3d",
+  "byteLength": 5431221,
+  "ed25519Signature": "KGqeFGZKEKmR4WKOl0o2QZdkdWYiUzXOrPcSg/8vJh2UMxzHMRKVtfd+hmqW+YMFo7dkQuo707inDoqeiYL8Bw=="
 }
