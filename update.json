@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.5.0",
+  "version": "2.6.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-09T17:10:39.282Z",
-  "releaseNotes": "AI Bro 2.5.0 将主窗口、菜单栏弹窗、插件页面、主题工坊和设置迁移到原生 AppKit，减少启动开销和常驻内存，让菜单栏响应更快。\n\n- 只在首次打开时创建窗口和弹窗，隐藏后暂停界面刷新。\n- 长列表复用可见行，插件数据更新时保留滚动位置，单选操作按插件声明的顺序显示。\n- 沿用现有插件协议、账号、配置与数据目录。升级无需重新安装插件。网页微应用继续使用系统 WebKit。\n\n适用于 Apple 芯片 Mac，需 macOS 14 或更高版本。已安装用户可在「设置」中检查更新。此版本使用项目本地签名，未经过 Apple 公证。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.5.0/AI-Bro-2.5.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.5.0/AI-Bro-2.5.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.5.0",
-  "sha256": "ee28c76a260e15c62574fe755b55fa64b93be4e708be670f3d96158e5eb0b0af",
-  "byteLength": 5290637,
-  "ed25519Signature": "cwE68eY0azKfNys5Tfmlsgz6R2Vgs+MEptD4RqN6j+RsxnVdM4xo4uFdKPNo0mWe1iSUFnZOWbEVltYhf2kJBA=="
+  "publishedAt": "2026-12-10T02:24:32.330Z",
+  "releaseNotes": "AI Bro 2.6.0：纯 AppKit 前端视觉与工业控件精雕修复。完整保留 2.5.0 纯 AppKit 架构与低占用性能优势，全面补齐 Direction A 工业控件（机械拨片开关、凹槽分段条、搜索框、语义胶囊徽章、图标槽与矢量徽标），修复 12 刻度圆环弧线断层、柱图圆角顶槽与居中刻度、折线图渐变填充及 Bento 等高卡片；同步恢复侧栏分隔线与选中指示点、菜单栏弹层双层外框与通道轨、设置页 1:1 实时模拟顶栏工作台、主题管理 3 列微型窗口画廊与 ⌘K 双行悬浮命令面板。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.6.0/AI-Bro-2.6.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.6.0/AI-Bro-2.6.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.6.0",
+  "sha256": "2b4f2bf965baae61a9f969a1ad31f6038cbef7472a5a75d62c76ea309002a8e4",
+  "byteLength": 5354065,
+  "ed25519Signature": "TxzWcozjiCm5geK9lmNCgvttDeGBRJra1HTckoDHm20P9xugvGPzvM32mRTIksRlKeoFBL5aogphknrj4a06CQ=="
 }
