@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.6.0",
+  "version": "2.7.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-10T02:24:32.330Z",
-  "releaseNotes": "AI Bro 2.6.0：纯 AppKit 前端视觉与工业控件精雕修复。完整保留 2.5.0 纯 AppKit 架构与低占用性能优势，全面补齐 Direction A 工业控件（机械拨片开关、凹槽分段条、搜索框、语义胶囊徽章、图标槽与矢量徽标），修复 12 刻度圆环弧线断层、柱图圆角顶槽与居中刻度、折线图渐变填充及 Bento 等高卡片；同步恢复侧栏分隔线与选中指示点、菜单栏弹层双层外框与通道轨、设置页 1:1 实时模拟顶栏工作台、主题管理 3 列微型窗口画廊与 ⌘K 双行悬浮命令面板。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.6.0/AI-Bro-2.6.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.6.0/AI-Bro-2.6.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.6.0",
-  "sha256": "2b4f2bf965baae61a9f969a1ad31f6038cbef7472a5a75d62c76ea309002a8e4",
-  "byteLength": 5354065,
-  "ed25519Signature": "TxzWcozjiCm5geK9lmNCgvttDeGBRJra1HTckoDHm20P9xugvGPzvM32mRTIksRlKeoFBL5aogphknrj4a06CQ=="
+  "publishedAt": "2026-12-10T05:05:06.166Z",
+  "releaseNotes": "AI Bro 2.7.0：纯 AppKit「克制编辑风 × 精密仪器」（Editorial Instrument v3）与 CALayer 弹簧动效重构。修复西文/中文双语光学混排与像素对齐细线图标，默认暖白/暖炭升级为更清透的 Editorial Chalk/Carbon；机械拨片开关、分段滑轨与弹层通道栏全面改由持久化 CALayer + 临界阻尼弹簧驱动；落实单层表面铁律彻底去除多层“框套框”，380pt 弹层直铺 Bento 卡片且 4 环读数零截断；左侧 184pt 导航栏新增插件默认 Top 5 +「展开全部」独立滚动。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.0/AI-Bro-2.7.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.0/AI-Bro-2.7.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.7.0",
+  "sha256": "86dbbb32c2239eb096f23aec65f621b1605d8da814fd78d8ffdab5cbe28b5ef1",
+  "byteLength": 5377219,
+  "ed25519Signature": "7kpmHKVSICblgwrsdCxMLyxiLn2RyPJvbrK8vBkhhVFaegXVRraqUGNNbn42WsKZ/TPGnAhqOcbAPG7B6PS0DA=="
 }
