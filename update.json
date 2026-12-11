@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.8.2",
+  "version": "2.9.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-11T09:39:09.299Z",
-  "releaseNotes": "AI Bro 2.8.2：修复菜单栏弹层顶部已选中信号橙插件名称在光标悬停或点击滞留时变灰的视觉问题，并消除按钮屏幕态半透明底色与 0.5pt 描边双重叠加：① AIBroButton 新增 suppressesHoverBackdrop 外部底板抑制与离窗自动清悬停，屏幕态改由 GPU CALayer 单次绘制（离屏快照仍保持 1:1 自绘）；② PopoverChannelRail 对当前已选中的信号橙标签开启抑制，光标悬停或点击切页后留在原地均保持纯粹信号橙胶囊；③ 同步保护收起态侧栏临时激活行，避免共享选中胶囊内叠加异色悬停块。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.2/AI-Bro-2.8.2-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.2/AI-Bro-2.8.2.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.8.2",
-  "sha256": "998063b45932c6c5ec6d1794d6010dbd56cf9835fcac1887c7cc8202c7c31ae3",
-  "byteLength": 5580690,
-  "ed25519Signature": "Rj7eVEOpzta/TJGCqkDOXO+otHGGuiVkFXmsKhQro07HzGUtBMwsjGp05w8fuy+zvHZMgP55fmx1XvKeMCPSCw=="
+  "publishedAt": "2026-12-11T16:01:05.305Z",
+  "releaseNotes": "AI Bro 2.9.0：全站四维度 UI 精修、单层滚动 820pt 弹层与统一 Direction A 表单体系——① 菜单栏弹层彻底消除列表嵌套双滚动条、放宽最大高度至 820pt（屏幕自适应）并全站锁定 .overlay 悬浮细滚动条，展开列表顺滑下拉；② 确立 8 档整数级字阶（20pt 页面标题、10pt 底线），修复自定义字体多字重与数字字体继承，全部 16 套内置/经典及第三方动态主题弱化文字全面校准至 WCAG AA ≥ 4.5:1，动态实时色彩与暗色遮罩彻底杜绝换肤残色；③ 新增全套 Direction A 表单原语（含密码显隐框、下拉键帽、滑块、取色器、统一横幅与空态），插件管理卡片启用按插件区分的低饱和工业识别色槽；④ 修复开关/分段轨临界阻尼弹簧动效、侧栏持久化滑行选中胶囊、Bento 图表按 id 原地复用插值、WebView 顶栏持久化防闪烁，并统一全站双语报错与术语；⑤ 彻底清理全仓过时文档与协议漂移。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.9.0/AI-Bro-2.9.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.9.0/AI-Bro-2.9.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.9.0",
+  "sha256": "aea81e5934a1bf11d15582f56b39c24e2ad8926782d401b8bddb8a510af7f93b",
+  "byteLength": 5714836,
+  "ed25519Signature": "m/SWfge3+dpDFXxuPNmL/wn7FkgWmuwxH2BfvtFPGJauuarANmsnRuYxEKR1pFltf3mwkYKnz1Nz2+ht+yWDCw=="
 }
