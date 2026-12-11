@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.8.0",
+  "version": "2.8.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-11T04:13:08.255Z",
-  "releaseNotes": "AI Bro 2.8.0：基座确立「松散好约束 + 权力下放给插件」原则，完成全套纯 AppKit / CoreGraphics 精密图表引擎重构与声明式协议扩容（100% 兼容现有插件）：① 现有 6 大图形原地换血——柱图去满槽升级为天际线 + 1pt 零基线 + 均值虚线 + 智能抽稀 X 轴（上限放宽至 120 项支持 90 天）、折线改单调保形样条 + 真虚线次轨 + 窄幅护栏、表盘缺省 270° 机械仪表弧（圆心嵌字 + 内圈刻度冠，兼开放 360° 自选）且单环自动左数右图、分段电平自适应晶格 + 热区渐变、菜单栏补齐同心双弧与 5 格微 VU；② 解除 0...1 强制归一化并新增 6 槽主题图表色板（series1...series6）与 Bento 不对称跨列；③ 新增堆叠构成条（composition）、精密热力矩阵（heatmap）、双向镜像示波器（mirrorTrace）与整行微浸润排行（wash）；④ 图表按 block.id 原地复用 230ms 阻尼过渡，内置 0-RPC 120fps 悬停准星探针。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.0/AI-Bro-2.8.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.0/AI-Bro-2.8.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.8.0",
-  "sha256": "efb2e2f86447a7c9c06cbbd2121684068ea75620460f5a4774fb7697570ba293",
-  "byteLength": 5557345,
-  "ed25519Signature": "gukJJZ27nxt2jm4Tpzxk5xuCZm7/r6bmt8NAc0+9xlSS76ZExSvQ48uM71NJycuyZU7GZoHrmSCbmLackG0fBQ=="
+  "publishedAt": "2026-12-11T08:23:51.417Z",
+  "releaseNotes": "AI Bro 2.8.1：确立面向全插件生态的视觉大方向规范、补齐渲染层自动兜底并全面打磨切换动效与窗口稳定性（100% 兼容现有插件）：① 重写 plugin-visual-spec.md 为「一页一焦点、同行同量级、信号同向与安静底色、动作归位不悬空、双画布严格分工」5 条视觉母原则，并新增 scripts/contracts.mjs lint-doc 软性视觉体检 CLI；② 基座渲染层自动兜底——单环 rings 卡片支持 split 左数右环构图并修复 unit:\"%\" 重复大字、误入 value 的长说明词自动降阶、柱图/折线刻度防重影防压字、宽屏构成条消除孤儿行、wash 排行与紧凑弹层动作条齐平；③ WebView 改由 didCommit 揭幕并新增 2pt 信号橙顶部进度细线，主窗被遮挡不再误卸载；④ 弹层合并原子宽高缩放锚定顶边消除 y 跳动、9 插件紧凑轨原位弹簧复用、主窗 4 页缓存无闪淡入、⌘K 丝滑开关、收起态侧栏临时项精准左对齐，设置页主题色点持久化消除 1Hz 重建并补齐完整无障碍操作。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.1/AI-Bro-2.8.1-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.1/AI-Bro-2.8.1.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.8.1",
+  "sha256": "d14fe230e109802fcdf8b64b342c9a967ade3af0e7f1f47f6cfdf7d7561194be",
+  "byteLength": 5579952,
+  "ed25519Signature": "ERzB6XNXBR2Ex/x2bjXNNEJQs/9xQlTn5/ZJ0d0MLhVnFOY8keqev0YvZ63nNstQIwqBcO8msqES1U4Mo+gSAg=="
 }
