@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.7.3",
+  "version": "2.8.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-10T15:58:01.749Z",
-  "releaseNotes": "AI Bro 2.7.3：修复声明式单选分段轨（如「AI 用量」「投资趋势」周期切换）在 380pt 弹层与主窗口中视觉撑满全宽但真实点击热区与 AXRadioButton 缩在最左侧 179pt 的问题，改由等宽 AIBroChoiceBar 统一驱动并保持视觉槽位、鼠标命中与无障碍坐标 1:1 同步随窗缩放；修复主窗口被遮挡或处于非前台时观察链静默停用导致 page.action 与刷新后正文滞留在旧文档的问题，同时补齐并发动作最后一次胜出令牌与弹层/主窗状态实时联动。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.3/AI-Bro-2.7.3-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.7.3/AI-Bro-2.7.3.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.7.3",
-  "sha256": "4eff8c7a85a54e0d921e9f97457d58944e77f34f825902829ba4ed50c59821e3",
-  "byteLength": 5436031,
-  "ed25519Signature": "1Qp3i/59RPH92mxPISiUCUGZGb2zUj9TeEho9+/n6/tWGPKuyS2E4sf2TdmfD2I2XYf8vIDQKWKeLb62NGt5BQ=="
+  "publishedAt": "2026-12-11T04:13:08.255Z",
+  "releaseNotes": "AI Bro 2.8.0：基座确立「松散好约束 + 权力下放给插件」原则，完成全套纯 AppKit / CoreGraphics 精密图表引擎重构与声明式协议扩容（100% 兼容现有插件）：① 现有 6 大图形原地换血——柱图去满槽升级为天际线 + 1pt 零基线 + 均值虚线 + 智能抽稀 X 轴（上限放宽至 120 项支持 90 天）、折线改单调保形样条 + 真虚线次轨 + 窄幅护栏、表盘缺省 270° 机械仪表弧（圆心嵌字 + 内圈刻度冠，兼开放 360° 自选）且单环自动左数右图、分段电平自适应晶格 + 热区渐变、菜单栏补齐同心双弧与 5 格微 VU；② 解除 0...1 强制归一化并新增 6 槽主题图表色板（series1...series6）与 Bento 不对称跨列；③ 新增堆叠构成条（composition）、精密热力矩阵（heatmap）、双向镜像示波器（mirrorTrace）与整行微浸润排行（wash）；④ 图表按 block.id 原地复用 230ms 阻尼过渡，内置 0-RPC 120fps 悬停准星探针。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.0/AI-Bro-2.8.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.0/AI-Bro-2.8.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.8.0",
+  "sha256": "efb2e2f86447a7c9c06cbbd2121684068ea75620460f5a4774fb7697570ba293",
+  "byteLength": 5557345,
+  "ed25519Signature": "gukJJZ27nxt2jm4Tpzxk5xuCZm7/r6bmt8NAc0+9xlSS76ZExSvQ48uM71NJycuyZU7GZoHrmSCbmLackG0fBQ=="
 }
