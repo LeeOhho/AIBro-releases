@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.8.1",
+  "version": "2.8.2",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-11T08:23:51.417Z",
-  "releaseNotes": "AI Bro 2.8.1：确立面向全插件生态的视觉大方向规范、补齐渲染层自动兜底并全面打磨切换动效与窗口稳定性（100% 兼容现有插件）：① 重写 plugin-visual-spec.md 为「一页一焦点、同行同量级、信号同向与安静底色、动作归位不悬空、双画布严格分工」5 条视觉母原则，并新增 scripts/contracts.mjs lint-doc 软性视觉体检 CLI；② 基座渲染层自动兜底——单环 rings 卡片支持 split 左数右环构图并修复 unit:\"%\" 重复大字、误入 value 的长说明词自动降阶、柱图/折线刻度防重影防压字、宽屏构成条消除孤儿行、wash 排行与紧凑弹层动作条齐平；③ WebView 改由 didCommit 揭幕并新增 2pt 信号橙顶部进度细线，主窗被遮挡不再误卸载；④ 弹层合并原子宽高缩放锚定顶边消除 y 跳动、9 插件紧凑轨原位弹簧复用、主窗 4 页缓存无闪淡入、⌘K 丝滑开关、收起态侧栏临时项精准左对齐，设置页主题色点持久化消除 1Hz 重建并补齐完整无障碍操作。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.1/AI-Bro-2.8.1-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.1/AI-Bro-2.8.1.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.8.1",
-  "sha256": "d14fe230e109802fcdf8b64b342c9a967ade3af0e7f1f47f6cfdf7d7561194be",
-  "byteLength": 5579952,
-  "ed25519Signature": "ERzB6XNXBR2Ex/x2bjXNNEJQs/9xQlTn5/ZJ0d0MLhVnFOY8keqev0YvZ63nNstQIwqBcO8msqES1U4Mo+gSAg=="
+  "publishedAt": "2026-12-11T09:39:09.299Z",
+  "releaseNotes": "AI Bro 2.8.2：修复菜单栏弹层顶部已选中信号橙插件名称在光标悬停或点击滞留时变灰的视觉问题，并消除按钮屏幕态半透明底色与 0.5pt 描边双重叠加：① AIBroButton 新增 suppressesHoverBackdrop 外部底板抑制与离窗自动清悬停，屏幕态改由 GPU CALayer 单次绘制（离屏快照仍保持 1:1 自绘）；② PopoverChannelRail 对当前已选中的信号橙标签开启抑制，光标悬停或点击切页后留在原地均保持纯粹信号橙胶囊；③ 同步保护收起态侧栏临时激活行，避免共享选中胶囊内叠加异色悬停块。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.2/AI-Bro-2.8.2-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.8.2/AI-Bro-2.8.2.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.8.2",
+  "sha256": "998063b45932c6c5ec6d1794d6010dbd56cf9835fcac1887c7cc8202c7c31ae3",
+  "byteLength": 5580690,
+  "ed25519Signature": "Rj7eVEOpzta/TJGCqkDOXO+otHGGuiVkFXmsKhQro07HzGUtBMwsjGp05w8fuy+zvHZMgP55fmx1XvKeMCPSCw=="
 }
