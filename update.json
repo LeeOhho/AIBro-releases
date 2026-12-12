@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "2.9.0",
+  "version": "2.9.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-11T16:01:05.305Z",
-  "releaseNotes": "AI Bro 2.9.0：全站四维度 UI 精修、单层滚动 820pt 弹层与统一 Direction A 表单体系——① 菜单栏弹层彻底消除列表嵌套双滚动条、放宽最大高度至 820pt（屏幕自适应）并全站锁定 .overlay 悬浮细滚动条，展开列表顺滑下拉；② 确立 8 档整数级字阶（20pt 页面标题、10pt 底线），修复自定义字体多字重与数字字体继承，全部 16 套内置/经典及第三方动态主题弱化文字全面校准至 WCAG AA ≥ 4.5:1，动态实时色彩与暗色遮罩彻底杜绝换肤残色；③ 新增全套 Direction A 表单原语（含密码显隐框、下拉键帽、滑块、取色器、统一横幅与空态），插件管理卡片启用按插件区分的低饱和工业识别色槽；④ 修复开关/分段轨临界阻尼弹簧动效、侧栏持久化滑行选中胶囊、Bento 图表按 id 原地复用插值、WebView 顶栏持久化防闪烁，并统一全站双语报错与术语；⑤ 彻底清理全仓过时文档与协议漂移。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.9.0/AI-Bro-2.9.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.9.0/AI-Bro-2.9.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.9.0",
-  "sha256": "aea81e5934a1bf11d15582f56b39c24e2ad8926782d401b8bddb8a510af7f93b",
-  "byteLength": 5714836,
-  "ed25519Signature": "m/SWfge3+dpDFXxuPNmL/wn7FkgWmuwxH2BfvtFPGJauuarANmsnRuYxEKR1pFltf3mwkYKnz1Nz2+ht+yWDCw=="
+  "publishedAt": "2026-12-12T13:36:42.469Z",
+  "releaseNotes": "AI Bro 2.9.1 · 更流畅的任务进度\n\n• 任务主卡上的火箭沿弧线向前飞，下载和列表中的浪尖跟随真实进度。分段仪表可以逐格填满，百分比跟着画面走。\n• 收到新进度时，动画会从当前位置继续。只有任务明确成功才显示对勾。打开系统「减少动态效果」后直接显示最新读数。\n• 优化菜单栏、插件卡片和设置页的刷新，减少重复布局和后台绘制。已有插件和设置可继续使用。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.9.1/AI-Bro-2.9.1-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v2.9.1/AI-Bro-2.9.1.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v2.9.1",
+  "sha256": "79fe3bb3d3265bbb8b909ab593a63d18309816eb42c50ee57e0fe8b78e9c6656",
+  "byteLength": 5697017,
+  "ed25519Signature": "A61T1d6B7gTtk36oorxsXLAAJSiC4n4ZOFT8gn7CXhBF1XXcAk1sokrrMB3LHAxLO+QUeINVpZL0hmpqQcn8Cw=="
 }
