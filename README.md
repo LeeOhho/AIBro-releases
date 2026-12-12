@@ -1,32 +1,23 @@
 # AI Bro Releases
 
-**AI Bro** 是 macOS（Apple Silicon · macOS 14+）原生轻内核菜单栏陪伴基座，采用 Direction A（精密工业仪器）视觉设计语言，通过按需下载的独立官方插件（[`AIBro-plugins`](https://github.com/LeeOhho/AIBro-plugins)）提供 AI 订阅与额度监控、30 来源本机 AI 用量统计、Mac 状态监控、AI 任务、考勤助手、定时断网、投资趋势与自定义触发等能力。
+AI Bro 是适用于 Apple 芯片 Mac 的原生菜单栏应用，需要 macOS 14 或更高版本。安装后从屏幕顶部菜单栏打开。关闭主窗口后，菜单栏仍可使用。
 
-- 当前最新版本：**v2.5.0**
-- 官方插件与商店索引：[`LeeOhho/AIBro-plugins`](https://github.com/LeeOhho/AIBro-plugins)
-- 基座面向插件能力变更日志：[`contracts/host-changelog.md`](https://github.com/LeeOhho/AIBro-plugins/blob/main/contracts/host-changelog.md)
+[下载最新版本](https://github.com/LeeOhho/AIBro-releases/releases/latest) · [3.0.0 更新说明](https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.0.0) · [官方插件](https://github.com/LeeOhho/AIBro-plugins) · [插件兼容性](https://github.com/LeeOhho/AIBro-plugins/blob/main/contracts/host-changelog.md)
 
-## 方式一：一键终端安装（推荐 · 零弹窗直接可用）
+## 安装与更新
 
-在任意一台 Apple Silicon Mac 终端运行以下一行命令（自动完成下载、SHA-256 校验、写入 `/Applications/AI Bro.app` 并清除系统隔离标记）：
+已有 AI Bro 的用户可在「设置」底部点击「检查更新」。首次安装请从[最新发布页](https://github.com/LeeOhho/AIBro-releases/releases/latest)下载 `.dmg` 文件，打开后将 `AI Bro.app` 拖到「应用程序」，再从那里启动。
 
-```bash
+应用使用本地代码签名，尚未通过 Apple 公证。首次打开时 macOS 可能会提示验证开发者。每个版本的发布页均附有 `SHA256SUMS.txt`，可用于核对下载文件。应用内更新还会验证 Ed25519 签名和代码签名。
+
+也可以先查看[安装脚本](install.sh)，再从终端安装。脚本会更新 `/Applications/AI Bro.app` 并重新启动应用。
+
+```sh
 curl -fsSL https://raw.githubusercontent.com/LeeOhho/AIBro-releases/main/install.sh | sh
 ```
 
-## 方式二：手动下载 DMG 安装
+## 3.0 的常用入口
 
-1. 前往 [Releases](https://github.com/LeeOhho/AIBro-releases/releases/latest) 下载 `AI-Bro-2.5.0.dmg`；
-2. 双击打开并将 `AI Bro.app` 拖入 `Applications`（应用程序）文件夹；
-3. 本应用暂未购买 Apple 付费公证，首次从浏览器下载打开前可在终端执行一次：
+在「设置」中排列顶栏读数，并选择最多三个常用插件。主窗口侧栏和菜单栏弹层共用常用顺序。其他已启用的插件仍可从侧栏打开，弹层中可从「全部」选择可见的插件。
 
-```bash
-xattr -cr "/Applications/AI Bro.app"
-```
-
-之后直接打开即可，**后续应用内自动更新与一键重启更新均不再触发系统拦阻**。
-
-## 自动更新与安全校验
-
-- AI Bro 内置极速原生更新器（支持后台静默预下载、断点续传、实时网速显示以及安静空闲自动重启，也可在「设置 → 关于」随时手动检查）。
-- 每次更新均经过 **HTTPS 传输 + Ed25519 公钥签名 + SHA-256 哈希 + 代码签名** 校验，通过 APFS 内核级原子互换安全替换 `/Applications/AI Bro.app`；所有加密 API Key、已安装插件与本机用量历史 100% 保留。
+通过「产品中心」按需安装或更新 AI 订阅、AI 用量、AI 环境、AI 任务、工作助手等插件。基座与插件分别更新。要使用联动时间轴，请搭配 [AI 用量 1.4.0](https://github.com/LeeOhho/AIBro-plugins/releases/tag/local-usage-v1.4.0) 或更高版本。旧基座继续显示原分析页。
