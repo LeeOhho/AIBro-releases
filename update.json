@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.0.1",
+  "version": "3.0.2",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-13T06:36:20.748Z",
-  "releaseNotes": "## AI Bro 3.0.1\n\n升级基座后，请在「产品中心」更新已安装的插件。插件独立分发，关闭自动更新的插件可以手动更新。主题、常用顺序和个人设置沿用原选择。\n\n- AI 订阅按周期查看剩余额度、重置时间与变化，自定义 API 单独列出。可以直接调整低额度提醒。\n- AI 用量联动时间轴与来源。AI 环境分开显示系统、工具与模型、存储空间。AI 任务展示实际观察到的活动和阶段。\n- 工作助手可查看 16 周出勤、按键计数和 Wi-Fi 计划。投资趋势可沿曲线查值。自定义触发支持列表内启停与编辑。谷歌翻译提供本地双语例句，主动送译后连接在线服务。\n- 主窗口、菜单栏弹层、产品中心、主题对比和设置预览共用原生控件。进度在采样之间连续变化，可在设置中减少动态效果。\n\n配套版本为 AI 订阅 1.10.0、AI 用量 1.4.1、AI 环境 2.4.0、AI 任务 1.3.0、工作助手 2.2.0、投资趋势 1.1.0、自定义触发 1.2.0、谷歌翻译 1.5.0。\n\n适用于 Apple 芯片 Mac，要求 macOS 14 及以上。应用使用本地代码签名，尚未通过 Apple 公证。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.0.1/AI-Bro-3.0.1-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.0.1/AI-Bro-3.0.1.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.0.1",
-  "sha256": "eab6e50626d1588413c9591203a4187529e88295df8249f07f0fad732b167eca",
-  "byteLength": 5961037,
-  "ed25519Signature": "LRkkdqxu0hI/ZCQSdN8tXgFrzt9wpr9EKfYTDTEk03QGG/zo8BDsjU1u4uBNLH+C70AUcuCFv1UmAiOMPHFCAg=="
+  "publishedAt": "2026-12-13T12:52:22.836Z",
+  "releaseNotes": "## AI Bro 3.0.2\n\n升级后，请在「产品中心」更新已安装的插件。开启自动更新的插件会按原有设置更新。\n\n- 菜单栏刷新失败时保留上次内容。操作结果未确认时，可以先刷新核实，避免重复执行。\n- 在「设置」中可直接选择弹层默认页、清空常用项或撤销重置。产品中心会区分目录连接失败和暂无更新，主题预览与应用分开。\n- AI 订阅将过期登录保留在「管理订阅」。AI 用量会指出哪些来源需要核实，并区分零用量和缺少记录。\n- AI 环境在清理前显示范围和影响，完成后列出跳过或失败的项目。进度动效自动适配主窗口和弹层。\n- AI 任务区分运行和等待。工作助手修正跨夜日期与日均工时。投资趋势标明缓存报价。自定义触发可单独停止运行中的任务。谷歌翻译保留输入草稿，避免超长原文被截断后发送。\n\n适用于 Apple 芯片 Mac，要求 macOS 14 或更高版本。应用使用本地代码签名，尚未通过 Apple 公证。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.0.2/AI-Bro-3.0.2-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.0.2/AI-Bro-3.0.2.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.0.2",
+  "sha256": "39b406b0f2b2348915331ec87f1f49541a657aa778dbdcf1d0a75a83f5674a91",
+  "byteLength": 5983927,
+  "ed25519Signature": "M/rflbA5susrvbiImyUGCK0SuVRMU72qZ8wyqAt799VGEXUSWPAjrSuNfzpvdtCdbwheQtxOaSJWOm3T8eNACA=="
 }
