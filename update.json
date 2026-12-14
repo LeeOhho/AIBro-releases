@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.2.1",
+  "version": "3.2.2",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-14T08:49:50.184Z",
-  "releaseNotes": "### v3.2.1 — 基座按需自动一次申请权限、极简状态交互与 `plugin.vaultUpdated`\n\n- **按需直接自动申请一次（持久化防重复弹窗）**：首次发现已启用插件需要且从未询问过的系统权限（桌面通知、Wi-Fi 定位、本机检测到的 `Factory CLI` / `zCode` 白名单钥匙串，以及首次实际需要特权的 `host.privileged.run`）时，直接由基座统一发起一次申请并持久化记账，用户拒绝或取消后绝不二次自动弹窗。\n- **极简状态交互（零显式授权按钮）**：「设置 → 权限管理」移除所有常驻的「授予一次 / 同步本机钥匙串凭据 / 安装助手」按钮；已授权项仅显示「已授权」，未授权项直接将「未授权」本身作为可点击入口立即授权或直达系统设置。\n- **第三方钥匙串同步彻底收归基座（`host.keychain.managedInSettings` + `plugin.vaultUpdated`）**：基座以非钥匙串/非 TCC 探测自动批量入仓，入仓后即时推送 `plugin.vaultUpdated` 并刷新插件页面/弹层，插件首页与 380pt 弹层彻底实现零导入按钮。\n- **Wi-Fi 异步授权实时回刷 & macOS「App 管理」引导**：系统定位弹窗点击「允许」后设置页即时变为「已授权」；启用应用更新类插件（如 `AI 环境`）时自动呈现直达 macOS「隐私与安全性 → App 管理」的入口。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.1/AI-Bro-3.2.1-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.1/AI-Bro-3.2.1.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.2.1",
-  "sha256": "3fa83df48a467415f6ff2c2d73b6e945ddb9901e6b90043a74674e38b3ca5640",
-  "byteLength": 6206688,
-  "ed25519Signature": "SDidFx64hJagjMqXopL2xK6Z9I3DSwfPd7H47m32nZBLY4+WCmQDmbcRNmJmegCqmJEac5t+pxbwrQvxrCc/Ag=="
+  "publishedAt": "2026-12-14T09:40:16.534Z",
+  "releaseNotes": "### v3.2.2 — 非阻塞通知授权编排与插件管理界面去噪\n\n- **修复通知横幅阻塞后续权限编排的问题**：将 macOS 非模态桌面通知申请改为独立非阻塞调度，不再锁死权限控件或延迟数分钟后才触发后续同步；插件状态更新时改为排队续跑，不再取消在途权限流程。\n- **插件管理去工程噪音**：移除已安装插件详情页中的 `运行模式 (stdio) / 协议与兼容 (v1) / 完整性校验 (SHA-256)` 技术参数卡及权限弹窗中的裸 SHA-256 哈希串，统一更名为白话「权限说明」（底层 SHA-256 与协议校验保持静默强执行）。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.2/AI-Bro-3.2.2-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.2/AI-Bro-3.2.2.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.2.2",
+  "sha256": "7aa8f0edb9b47b79a418b4df8c94931781f39692d0987dddca666623c5042427",
+  "byteLength": 6206645,
+  "ed25519Signature": "D+ZBca3n8EOvzE7q+ksZ4U7FWv81uCNpoge7U7OdDq04O/SHC4KcWoXgbAIMk3v2w2/4kF5hL26/lrUkBbyFBw=="
 }
