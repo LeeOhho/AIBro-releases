@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.1.0",
+  "version": "3.2.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-14T04:29:25.098Z",
-  "releaseNotes": "AI Bro 3.1.0：新增事件驱动型插件触达与浮现机制（协议 v1 增量兼容）——支持活跃/紧急插件在 380pt 弹层与主窗侧栏临时动态浮起（保留 Top 3 默认秩序，自动防抖沉回）、系统通知与顶栏分段点击直达对应频道、菜单栏插件级「空闲时自动隐藏」、受控应用前置聚焦原语 host.app.activate（双重门控）及 380pt 弹层顶部 24pt 跨插件紧急轻提示条。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.1.0/AI-Bro-3.1.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.1.0/AI-Bro-3.1.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.1.0",
-  "sha256": "cdb742129f025a2d6ec60dc8a499779a6ef3639ea629d652d4c101272d8d30c9",
-  "byteLength": 6052081,
-  "ed25519Signature": "rAuvfD9rWLd03wH3kXLhuEZ3jpk2XKomrG7HLlcW8Ycmaw0Z3CGcO0va/bZNb8136sgZPb02FAY6xUMH30/TCw=="
+  "publishedAt": "2026-12-14T06:58:02.194Z",
+  "releaseNotes": "### v3.2.0 — 权限全量收归基座、升级权限继承加固与声明式图表精修\n\n- **权限全量收归基座（`host.permissions`）**：在「设置 → 权限管理」统一展示系统权限实时态与逐插件复用开关，所有系统权限由固定签名的 `AI Bro.app` 申请一次并在已授权插件间零弹窗复用；后台静默调用授权弹窗一律拦截。\n- **第三方钥匙串一次性导入（`host.keychain.importOnce`）**：严禁插件直连 macOS 钥匙串；仅在用户显式点击时由基座白名单代读一次并转存入基座 AES-GCM 凭据仓，后续刷新与插件升级永久零密码框。\n- **单一按需基座特权助手（`host.privilegedHelper`）**：严禁插件调用 `sudo` 或管理员提权脚本；内置单一按需 `SMAppService.daemon`（内核级同签名 XPC 校验 + 120s 空闲自动退出），未安装时绝不弹密码框。\n- **跨更新无缝继承权限加固**：OTA 自更新补齐证书级 Designated Requirement（拒绝 ad-hoc / `cdhash`）与 entitlements 一致性门禁，确保所有后续更新持续继承既有系统权限、绝不重复申请。\n- **`ui.linkedProbe` 与声明式图表实机精修**：新增区间总览态（`initialSelectionMode: \"range\" | \"point\"`）、构成表与子行实时降序排序及 0 值折叠、原始量纲右轴量级自适应防截断、`composition` 极小非零占比显示 `<1%`，以及 380pt 弹层动态增高、左缘对齐与刻度防碰撞。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.0/AI-Bro-3.2.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.0/AI-Bro-3.2.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.2.0",
+  "sha256": "3872a01e4f5cf93a8e17091fa8f6105509123eb850d92b2511d43c689eacaed7",
+  "byteLength": 6155890,
+  "ed25519Signature": "8kgt+l70Bms57ILQJwPidANggNUKy1xMUdkd5AF4KCQyd4AE+SzXjBkwdQss5UXW5tB7V80/PTBw7o4UVoEaAg=="
 }
