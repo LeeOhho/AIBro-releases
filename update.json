@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.0.4",
+  "version": "3.1.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-14T02:54:37.523Z",
-  "releaseNotes": "## AI Bro 3.0.4\n\n升级后，请在「插件管理」更新已安装的 8 个官方插件。开启自动更新的插件会按原有设置自动更新。\n\n- 380pt 菜单栏弹层拉开 L1/L2 视觉层级：顶部通道切换轨保留唯一信号橙胶囊，弹层内部周期与子页切换升级为轻细 24pt 炭黑下划线样式。\n- 弹层信息自足化升级，减少打开主窗口频次：AI 用量联动时间轴新增四项核心指标带（请求数、缓存命中、解码速度/活跃工具、输入/输出）、< / > 日期步进、同比「对比」开关与滚轮驱动刻度盘；多表盘底部新增 24 柱消耗趋势条；AI 任务行支持弹层内原地展开阶段里程碑；投资趋势自选行新增内联微折线图；API 额度行新增 12 段微进度条；AI 环境与工作助手弹层分别支持直接切换「本机状态 / 工具与模型 / 空间」与「考勤 / 键盘 / Wi-Fi」。\n- 侧栏系统区统一为「插件管理 / 主题管理 / 设置」；插件管理新增「已安装 / 插件市场」顶栏切换、内联更新提示与运行环境/协议/SHA-256 详情卡；主题管理新增「主窗 / 弹层」分屏对比切换、实时材质与 WCAG 对比度检测条以及保底主题锁标；设置页新增快捷键速览。\n\n适用于 Apple 芯片 Mac，要求 macOS 14 或更高版本。应用使用本地代码签名，尚未通过 Apple 公证。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.0.4/AI-Bro-3.0.4-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.0.4/AI-Bro-3.0.4.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.0.4",
-  "sha256": "696cedb61ecb9f1f329c367e8c4c459c1906ec98a9a7a269e4bc2bd06c2a39ef",
-  "byteLength": 6005326,
-  "ed25519Signature": "jwm4kOeaiixeD2NMFODQHhbnBnjp7BMJVbRMbyLIa+rI+On9K7zRswkDw+Hq9ZR0tRTYifBbFASyQhX6/d3qDg=="
+  "publishedAt": "2026-12-14T04:29:25.098Z",
+  "releaseNotes": "AI Bro 3.1.0：新增事件驱动型插件触达与浮现机制（协议 v1 增量兼容）——支持活跃/紧急插件在 380pt 弹层与主窗侧栏临时动态浮起（保留 Top 3 默认秩序，自动防抖沉回）、系统通知与顶栏分段点击直达对应频道、菜单栏插件级「空闲时自动隐藏」、受控应用前置聚焦原语 host.app.activate（双重门控）及 380pt 弹层顶部 24pt 跨插件紧急轻提示条。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.1.0/AI-Bro-3.1.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.1.0/AI-Bro-3.1.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.1.0",
+  "sha256": "cdb742129f025a2d6ec60dc8a499779a6ef3639ea629d652d4c101272d8d30c9",
+  "byteLength": 6052081,
+  "ed25519Signature": "rAuvfD9rWLd03wH3kXLhuEZ3jpk2XKomrG7HLlcW8Ycmaw0Z3CGcO0va/bZNb8136sgZPb02FAY6xUMH30/TCw=="
 }
