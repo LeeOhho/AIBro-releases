@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.2.2",
+  "version": "3.3.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-14T09:40:52.241Z",
-  "releaseNotes": "### v3.2.2 — 非阻塞通知授权编排与插件管理界面去噪\n\n- **修复通知横幅阻塞后续权限编排的问题**：将 macOS 非模态桌面通知申请改为独立非阻塞调度，不再锁死权限控件或延迟数分钟后才触发后续同步；插件状态更新时改为排队续跑，不再取消在途权限流程。\n- **插件管理去工程噪音**：移除已安装插件详情页中的 `运行模式 (stdio) / 协议与兼容 (v1) / 完整性校验 (SHA-256)` 技术参数卡及权限弹窗中的裸 SHA-256 哈希串，统一更名为白话「权限说明」（底层 SHA-256 与协议校验保持静默强执行）。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.2/AI-Bro-3.2.2-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.2.2/AI-Bro-3.2.2.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.2.2",
-  "sha256": "6a96cdd7adbeed7c291f72b293b66891a39dab99d1eeff24f00fba309ed78282",
-  "byteLength": 6206645,
-  "ed25519Signature": "38WJLi2mujCjm9XaRho6uxMuwnCQl/vVaxrDQcy5cJ9vZFQU77NvmqbCppnhCe6+SFJ+XxPaKAMCc+sQIwRYCQ=="
+  "publishedAt": "2026-12-17T07:40:50.245Z",
+  "releaseNotes": "AI Bro 3.3.1 统一安排插件定时查询，合并相近的后台采样。关闭窗口和菜单后，页面变化会留到下次打开时一起刷新，顶栏读数和提醒继续工作。\n\n修复快速切换菜单通道时可能一直等待、插件休眠时重开可能重复启动的问题。AI 任务升级到 1.4.0 后，采集中打开菜单可先查看上次完整结果，随后自动刷新。\n\n新增直接卸载入口。在「插件管理」中选择已安装的插件，点击启用开关右侧的「卸载…」，也可以右键点击侧栏插件。重新安装后会恢复设置和本机数据。解除本地挂载会保留源目录。\n\n请在「插件管理」更新已安装的插件。基座与插件可按任一顺序升级，原有设置和数据保留。适用于 Apple 芯片 Mac，macOS 14 或更高版本。应用使用本地代码签名，尚未通过 Apple 公证。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.3.1/AI-Bro-3.3.1-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.3.1/AI-Bro-3.3.1.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.3.1",
+  "sha256": "d09ba7b91de9ff7dfd8e7a9437a28d70509c770640dff7761288099334159bef",
+  "byteLength": 6269260,
+  "ed25519Signature": "SXHiRrGS8UQsJq7UA0qC0gL+1nnwt1zWW4meTTygSPqDaoqPd801bSPS+z6sy4xiIPz/qsBEKQlyvg1aKguUBA=="
 }
