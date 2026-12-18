@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.4.0",
+  "version": "3.4.3",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-18T01:55:13.543Z",
-  "releaseNotes": "AI Bro 3.4.0 精简了主窗口和菜单栏。插件管理只保留安装、更新、卸载。菜单栏弹层用一行图标切换插件，点选后显示名称。\n\n卸载会保留数据，操作后可撤销。如果插件有运行中的计划，会先提示暂停。AI 用量自动统计，工作助手仅在有可补记录时显示补卡按钮和数量，点击即可补卡，支持撤销。\n\n请先升级 AI Bro，再到「插件管理」更新插件。新版工作助手、投资趋势、谷歌翻译和自定义触发需要 AI Bro 3.4.0 或更高版本。\n\n适用于 Apple 芯片 Mac，需 macOS 14 或更高版本。首次安装请下载 AI-Bro-3.4.0.dmg。本版本采用本地代码签名，尚未通过 Apple 公证。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.0/AI-Bro-3.4.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.0/AI-Bro-3.4.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.4.0",
-  "sha256": "9a3cf8c79aaf1f0eb37c8b05d7f375db96b9085d9d6b97f226dc75b3ab50417b",
-  "byteLength": 6021536,
-  "ed25519Signature": "msAjXwiGXLiyT+fYMLYVSLhnlxFYXTlj53Lk5YDTPC9H61W3L7iPLgvGFzlw3QIo5wFnNg2Xzdg6gZkgxqJECQ=="
+  "publishedAt": "2026-12-18T09:56:59.492Z",
+  "releaseNotes": "AI 用量在菜单栏直接按工具列出模型，点击或拖动全宽柱图即可查看对应时段的明细。Factory 的 Standard 和 Core 合并到一张卡，支持自动续期。工作助手补回今日敲击、亮屏、打卡与近期记录。AI 环境显示高占用应用，自定义触发显示最近执行结果。请在「插件管理」更新配套插件。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.3/AI-Bro-3.4.3-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.3/AI-Bro-3.4.3.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.4.3",
+  "sha256": "58b7f6631924df0414404fcbcfb4fdca8cae24e1c019a38aa8d35f3a3deb6bd5",
+  "byteLength": 6034217,
+  "ed25519Signature": "W2C/0f/7u/JaRYQjYMQ8jk+xAbJtHu261TIEw4xp+Y2qhsPm3eECmX6TeCeY1uYP5d2BlsBYK+ZWHKfJqgXrAw=="
 }
