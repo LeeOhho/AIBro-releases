@@ -1,2 +1,2 @@
-9a3cf8c79aaf1f0eb37c8b05d7f375db96b9085d9d6b97f226dc75b3ab50417b  AI-Bro-3.4.0-arm64.tar.gz
-6d405b88888ff0feb109dd7522d2beedd728a0634714430b2f9cd63858e643a6  AI-Bro-3.4.0.dmg
+58b7f6631924df0414404fcbcfb4fdca8cae24e1c019a38aa8d35f3a3deb6bd5  AI-Bro-3.4.3-arm64.tar.gz
+0a455d038132ef1cf43ce287af51f5f1e633f4cbad4dd5c18ecc7ea4be5bc50d  AI-Bro-3.4.3.dmg
