@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.4.5",
+  "version": "3.5.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-19T03:26:55.749Z",
-  "releaseNotes": "AI 订阅恢复「从本机导入」，先在本机查找并去重，点「导入」后才查询所选服务。菜单栏和侧栏共用插件顺序。修复用量统计遗漏、切换账户后读数回退、补卡保存失败和定时任务重复执行等问题。请到「插件管理」更新配套插件。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.5/AI-Bro-3.4.5-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.5/AI-Bro-3.4.5.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.4.5",
-  "sha256": "15d2b25a13b30efd387d9c3d4fe79cbf869c762a5f7aa2119ad3a1b318658d5e",
-  "byteLength": 6071445,
-  "ed25519Signature": "YYWFHq8B3nyPHiGXoy7vwgmujgkLePXApcIeu4+G68Udhcp/aIf8/+849gFjLT+fbmUy7wKPgReLkFGrj4gqCg=="
+  "publishedAt": "2026-12-19T14:42:17.133Z",
+  "releaseNotes": "暖白和暖炭重新设计，纯白保持原样。AI 用量在菜单栏和主窗按工具展开模型，AI 订阅可直接比较各周期的剩余额度。工作助手在菜单栏显示今日工时、敲击和亮屏时间，主窗可查看 16 周每日工时。请在「插件管理」更新配套插件。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.5.0/AI-Bro-3.5.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.5.0/AI-Bro-3.5.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.5.0",
+  "sha256": "3d9a166af44d3cb6e1180f50db448148eb90b3f00090cb36a4a420077684ff66",
+  "byteLength": 6149663,
+  "ed25519Signature": "wbqax2dE7W3Ul1xZmImZ4ckwD3vlseuLPqytd29MOLEOlqWFiIC+G9CEdsg/zkyZEtOzPhMXjmad2wPPY3IfBA=="
 }
