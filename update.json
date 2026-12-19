@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.4.3",
+  "version": "3.4.5",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-18T09:56:59.492Z",
-  "releaseNotes": "AI 用量在菜单栏直接按工具列出模型，点击或拖动全宽柱图即可查看对应时段的明细。Factory 的 Standard 和 Core 合并到一张卡，支持自动续期。工作助手补回今日敲击、亮屏、打卡与近期记录。AI 环境显示高占用应用，自定义触发显示最近执行结果。请在「插件管理」更新配套插件。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.3/AI-Bro-3.4.3-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.3/AI-Bro-3.4.3.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.4.3",
-  "sha256": "58b7f6631924df0414404fcbcfb4fdca8cae24e1c019a38aa8d35f3a3deb6bd5",
-  "byteLength": 6034217,
-  "ed25519Signature": "W2C/0f/7u/JaRYQjYMQ8jk+xAbJtHu261TIEw4xp+Y2qhsPm3eECmX6TeCeY1uYP5d2BlsBYK+ZWHKfJqgXrAw=="
+  "publishedAt": "2026-12-19T03:26:55.749Z",
+  "releaseNotes": "AI 订阅恢复「从本机导入」，先在本机查找并去重，点「导入」后才查询所选服务。菜单栏和侧栏共用插件顺序。修复用量统计遗漏、切换账户后读数回退、补卡保存失败和定时任务重复执行等问题。请到「插件管理」更新配套插件。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.5/AI-Bro-3.4.5-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.4.5/AI-Bro-3.4.5.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.4.5",
+  "sha256": "15d2b25a13b30efd387d9c3d4fe79cbf869c762a5f7aa2119ad3a1b318658d5e",
+  "byteLength": 6071445,
+  "ed25519Signature": "YYWFHq8B3nyPHiGXoy7vwgmujgkLePXApcIeu4+G68Udhcp/aIf8/+849gFjLT+fbmUy7wKPgReLkFGrj4gqCg=="
 }
