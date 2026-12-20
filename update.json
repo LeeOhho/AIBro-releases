@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.5.0",
+  "version": "3.6.0",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-19T14:42:17.133Z",
-  "releaseNotes": "暖白和暖炭重新设计，纯白保持原样。AI 用量在菜单栏和主窗按工具展开模型，AI 订阅可直接比较各周期的剩余额度。工作助手在菜单栏显示今日工时、敲击和亮屏时间，主窗可查看 16 周每日工时。请在「插件管理」更新配套插件。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.5.0/AI-Bro-3.5.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.5.0/AI-Bro-3.5.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.5.0",
-  "sha256": "3d9a166af44d3cb6e1180f50db448148eb90b3f00090cb36a4a420077684ff66",
-  "byteLength": 6149663,
-  "ed25519Signature": "wbqax2dE7W3Ul1xZmImZ4ckwD3vlseuLPqytd29MOLEOlqWFiIC+G9CEdsg/zkyZEtOzPhMXjmad2wPPY3IfBA=="
+  "publishedAt": "2026-12-20T10:00:56.944Z",
+  "releaseNotes": "插件管理改为四列卡片，安装、更新和开关都在卡片上。工作助手把考勤和月报合到一页，月历逐日显示工时与敲击次数。AI 环境可按 CPU 或内存查看进程，AI 订阅在额度重置后自动补查。请在「插件管理」更新 8 款配套插件。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.6.0/AI-Bro-3.6.0-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.6.0/AI-Bro-3.6.0.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.6.0",
+  "sha256": "f38ccd0e169c57d800ea3e412bf05a016cb63966b1f015b2cef15889a5439e86",
+  "byteLength": 6580727,
+  "ed25519Signature": "HgI5Z1K8kj9mOSM5fFLNeZv4st7rzgMEZkAdkzOFCmkG0IHonlDU/PCStNo9UUnnJBoF2VQAg605Rddx1DXRCA=="
 }
