@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "3.6.0",
+  "version": "3.6.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-20T10:00:56.944Z",
-  "releaseNotes": "插件管理改为四列卡片，安装、更新和开关都在卡片上。工作助手把考勤和月报合到一页，月历逐日显示工时与敲击次数。AI 环境可按 CPU 或内存查看进程，AI 订阅在额度重置后自动补查。请在「插件管理」更新 8 款配套插件。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.6.0/AI-Bro-3.6.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.6.0/AI-Bro-3.6.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.6.0",
-  "sha256": "f38ccd0e169c57d800ea3e412bf05a016cb63966b1f015b2cef15889a5439e86",
-  "byteLength": 6580727,
-  "ed25519Signature": "HgI5Z1K8kj9mOSM5fFLNeZv4st7rzgMEZkAdkzOFCmkG0IHonlDU/PCStNo9UUnnJBoF2VQAg605Rddx1DXRCA=="
+  "publishedAt": "2026-12-20T16:06:18.517Z",
+  "releaseNotes": "修复主窗口切换插件和「插件管理」时的重影。菜单栏切换更平滑，连续点击或用方向键切换时，内容和选中项保持一致。主题与设置可以直接互切，日期、筛选和开关的反馈更清晰。支持系统「减少动态效果」。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.6.1/AI-Bro-3.6.1-arm64.tar.gz",
+  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.6.1/AI-Bro-3.6.1.dmg",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.6.1",
+  "sha256": "444cd25334f19cc86bfd4e8245e5309f5df4e30513ad11646308e9e228af32b5",
+  "byteLength": 6585755,
+  "ed25519Signature": "fYMWKHVP4cbAbLARrsJ/Lq1UexdNWs3s3aH13SWGTVRd7av9FL0AupTZPqPgKtfhy5uLcCUI6rSpsIUHQH9kBg=="
 }
