@@ -1,13 +1,25 @@
 {
   "schemaVersion": 1,
-  "version": "3.7.0",
+  "version": "3.5.1",
   "minMacOSVersion": "14.0",
-  "publishedAt": "2026-12-21T06:52:38.207Z",
-  "releaseNotes": "主窗口切页时，标题和正文分开滑入。菜单栏图标平滑让位，只展开当前插件的名称。切换额度、查看用量、翻月和交换翻译方向时，只有相关内容会动。保留原有布局和三套主题，支持系统「减少动态效果」。",
-  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.0/AI-Bro-3.7.0-arm64.tar.gz",
-  "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.0/AI-Bro-3.7.0.dmg",
-  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.7.0",
-  "sha256": "e516ea54228d5c3e4c8a6e135c4001a6fc1219bf96678b1e2e9fbea4e57dc669",
-  "byteLength": 6624499,
-  "ed25519Signature": "R5RdknegrLK/ppCJMT4uc6blMHtyXF+VleGwNLhBkzxr3I5ACdcS9R2Cyx1dTMqaXIHPunp6PSP3+Gmw9lEgCQ=="
+  "publishedAt": "2026-12-21T08:40:51.888Z",
+  "releaseNotes": "修复 3.5.0 自动更新中断的问题。保留已有偏好，空闲时继续升级到正式版。",
+  "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.5.1/AI-Bro-3.5.1-arm64.tar.gz",
+  "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.5.1",
+  "sha256": "7b25a26ec819a47874684a1a334b0edf8b97f5b6df7fba3627da0832e7aff8d2",
+  "byteLength": 6162802,
+  "ed25519Signature": "bPDPkalrqoNHGj3ynA4XtWJhszrTXOprFnxOWe4wGo72DN45WlJSWXFCRmuiOBOiICXaWTB6H5Yk8g2/e78lBg==",
+  "stable": {
+    "schemaVersion": 1,
+    "version": "3.7.0",
+    "minMacOSVersion": "14.0",
+    "publishedAt": "2026-12-21T06:52:38.207Z",
+    "releaseNotes": "主窗口切页时，标题和正文分开滑入。菜单栏图标平滑让位，只展开当前插件的名称。切换额度、查看用量、翻月和交换翻译方向时，只有相关内容会动。保留原有布局和三套主题，支持系统「减少动态效果」。",
+    "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.0/AI-Bro-3.7.0-arm64.tar.gz",
+    "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.0/AI-Bro-3.7.0.dmg",
+    "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.7.0",
+    "sha256": "e516ea54228d5c3e4c8a6e135c4001a6fc1219bf96678b1e2e9fbea4e57dc669",
+    "byteLength": 6624499,
+    "ed25519Signature": "R5RdknegrLK/ppCJMT4uc6blMHtyXF+VleGwNLhBkzxr3I5ACdcS9R2Cyx1dTMqaXIHPunp6PSP3+Gmw9lEgCQ=="
+  }
 }
