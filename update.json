@@ -11,15 +11,15 @@
   "ed25519Signature": "bPDPkalrqoNHGj3ynA4XtWJhszrTXOprFnxOWe4wGo72DN45WlJSWXFCRmuiOBOiICXaWTB6H5Yk8g2/e78lBg==",
   "stable": {
     "schemaVersion": 1,
-    "version": "3.7.0",
+    "version": "3.7.2",
     "minMacOSVersion": "14.0",
-    "publishedAt": "2026-12-21T06:52:38.207Z",
-    "releaseNotes": "主窗口切页时，标题和正文分开滑入。菜单栏图标平滑让位，只展开当前插件的名称。切换额度、查看用量、翻月和交换翻译方向时，只有相关内容会动。保留原有布局和三套主题，支持系统「减少动态效果」。",
-    "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.0/AI-Bro-3.7.0-arm64.tar.gz",
-    "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.0/AI-Bro-3.7.0.dmg",
-    "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.7.0",
-    "sha256": "e516ea54228d5c3e4c8a6e135c4001a6fc1219bf96678b1e2e9fbea4e57dc669",
-    "byteLength": 6624499,
-    "ed25519Signature": "R5RdknegrLK/ppCJMT4uc6blMHtyXF+VleGwNLhBkzxr3I5ACdcS9R2Cyx1dTMqaXIHPunp6PSP3+Gmw9lEgCQ=="
+    "publishedAt": "2026-12-22T12:14:56.382Z",
+    "releaseNotes": "搭配 AI 用量 1.8.3，在菜单栏直接切换今天、7 天、30 天、90 天和全部。修复后台更新失败后停留在旧版本的问题，恢复设置中的「检查更新」。移除麦克风权限和录屏旁白，保留系统声音。",
+    "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.2/AI-Bro-3.7.2-arm64.tar.gz",
+    "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.2/AI-Bro-3.7.2.dmg",
+    "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.7.2",
+    "sha256": "d5c096d280c0dace622256db495aef1e23356179c46b7d64faa1b65737864242",
+    "byteLength": 6633381,
+    "ed25519Signature": "9tsuyPbql5UnlS2VcSquTEMv9Iu3EFAGtWaSh01VCY38WkIPvvZ7PtOlGpky3CXza0gYDO/Ui7jFjgvVoTULDA=="
   }
 }
