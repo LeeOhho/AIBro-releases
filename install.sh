@@ -18,8 +18,8 @@ echo "→ 正在获取 AI Bro 最新版本信息..."
 curl -fsSL "$FEED_URL" -o "$TMP_DIR/update.json"
 
 VERSION="$(/usr/bin/plutil -extract version raw -o - "$TMP_DIR/update.json")"
-if [ "$VERSION" = "3.5.1" ]; then
-  # Only the native 3.5.0 updater needs the intermediate bundle.
+if [ "$VERSION" = "3.5.1" ] || [ "$VERSION" = "3.7.1" ]; then
+  # Only the native updater needs an intermediate bundle.
   /usr/bin/plutil -extract stable json -o "$TMP_DIR/stable.json" "$TMP_DIR/update.json"
   mv "$TMP_DIR/stable.json" "$TMP_DIR/update.json"
   VERSION="$(/usr/bin/plutil -extract version raw -o - "$TMP_DIR/update.json")"
