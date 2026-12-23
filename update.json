@@ -3,7 +3,7 @@
   "version": "3.7.1",
   "minMacOSVersion": "14.0",
   "publishedAt": "2026-12-22T13:23:13.135Z",
-  "releaseNotes": "自动升级过渡版。完成后会继续更新至 AI Bro 3.7.2，无需手动安装。",
+  "releaseNotes": "自动升级过渡版。完成后会继续更新至最新正式版，无需手动安装。",
   "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.1/AI-Bro-3.7.1-arm64.tar.gz",
   "sha256": "a560fb746bce185a8ddf7d8859e5de63d971eaad1bd1e9b45eef5ca799655ad9",
   "byteLength": 6631450,
@@ -11,15 +11,15 @@
   "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.7.1",
   "stable": {
     "schemaVersion": 1,
-    "version": "3.7.2",
+    "version": "3.8.0",
     "minMacOSVersion": "14.0",
-    "publishedAt": "2026-12-22T12:14:56.382Z",
-    "releaseNotes": "搭配 AI 用量 1.8.3，在菜单栏直接切换今天、7 天、30 天、90 天和全部。修复后台更新失败后停留在旧版本的问题，恢复设置中的「检查更新」。移除麦克风权限和录屏旁白，保留系统声音。",
-    "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.2/AI-Bro-3.7.2-arm64.tar.gz",
-    "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.7.2/AI-Bro-3.7.2.dmg",
-    "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.7.2",
-    "sha256": "d5c096d280c0dace622256db495aef1e23356179c46b7d64faa1b65737864242",
-    "byteLength": 6633381,
-    "ed25519Signature": "9tsuyPbql5UnlS2VcSquTEMv9Iu3EFAGtWaSh01VCY38WkIPvvZ7PtOlGpky3CXza0gYDO/Ui7jFjgvVoTULDA=="
+    "publishedAt": "2026-12-23T14:45:48.996Z",
+    "releaseNotes": "主窗口和菜单栏加入液态玻璃动效。按住插件图标、时间范围或筛选项，滑到目标后松手即可切换。拖出控件或按 Esc 取消。原有布局和纯白、暖白、暖炭三套配色保持不变，8 款官方插件无需重装。",
+    "archiveURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.8.0/AI-Bro-3.8.0-arm64.tar.gz",
+    "dmgURL": "https://github.com/LeeOhho/AIBro-releases/releases/download/v3.8.0/AI-Bro-3.8.0.dmg",
+    "releasePageURL": "https://github.com/LeeOhho/AIBro-releases/releases/tag/v3.8.0",
+    "sha256": "7fe0562f532c86fb22052a5cff8f514313bb991904c465c297d878e6eb667866",
+    "byteLength": 6664213,
+    "ed25519Signature": "YodPH8iw38hSGSMorZ6IuNRu9fJ8HL9rogRB6z+fu4AX+ki0lrZfhe3WpJja8/DLLKbsfjp1Tfk7vJp44AqJBg=="
   }
 }
